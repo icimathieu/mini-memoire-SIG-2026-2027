@@ -1,0 +1,10 @@
+[project]
+name = "mini-memoire-sig"
+version = "0.1.0"
+description = "Lieux symbolisés dans les cartes anciennes : pictogrammes et toponymes, de Cassini à Jaeger"
+requires-python = ">=3.12"
+dependencies = [
+    "rasterio>=1.5.2",
+    "sahi>=0.14.1",
+    "ultralytics>=8.4.221",
+]

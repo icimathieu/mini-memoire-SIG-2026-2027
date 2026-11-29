@@ -1,0 +1,55 @@
+# Données mobilisées
+
+Un sous-dossier par source, puis un sous-dossier par carte ou feuille.
+Relevé du **2026-11-24**. Les images lourdes ne sont pas versionnées : elles se retéléchargent avec les scripts de `scripts/`.
+
+| Dossier | Source | État |
+|---|---|---|
+| `jaeger_rumsey/` | *Grand Atlas d'Allemagne en LXXXI feuilles*, J.W.A. Jaeger, Francfort-sur-le-Main, 1789 — David Rumsey Map Collection | ⚠️ inventaire complet, **17 images sur 85** (le serveur a coupé les connexions ensuite ; relancer le script) |
+| `cassini_bnf_ign/` | Carte de Cassini, exemplaire BnF géoréférencé par l'IGN (2025), flux WMTS de la Géoplateforme | ✅ capacités du service + extrait de la feuille 52 (12 193 × 7 876 px, 250 Mo) |
+| `cassini_loc/` | Carte de Cassini, exemplaire de la Library of Congress (utilisé pour les stages 2024) | ❌ accès automatique refusé (HTTP 403, vérification Cloudflare) |
+| `cassini_bnf_gallica/` | Carte de Cassini, exemplaire source de la BnF sur Gallica | ❌ accès automatique refusé (HTTP 403, blocage Cloudflare) |
+| `cassini_f52_didomena/` | Données SIG de la planche n° 52 de Cassini (Didomena, EHESS) | ❌ connexion réinitialisée par le serveur à chaque essai |
+
+## `jaeger_rumsey/`
+
+- **Notice** : Pub List No `15954.000`, type « National Atlas », 81 feuilles, échelle indiquée 1:200 000,
+  barre d'échelle « Echelle de 2 Lieues d'Allemagne ». 85 images : couverture, mappemonde, page de titre (= feuille I),
+  plan d'assemblage, puis feuilles II à LXXXI.
+- **Inventaire** : `search_pub_list_no_15954.json`, réponse brute de
+  `https://www.davidrumsey.com/luna/servlet/as/search?q=pub_list_no%3D15954.000&sort=Pub_List_No_InitialSort&os=0&bs=200`.
+- **Par élément** : `NNN_feuille_XX_<romain>/` (NNN = rang dans l'atlas) avec
+  `image.jp2` (image maître, lien « Full Image Download in JP2 Format », environ 12 700 × 8 700 px, 17 à 22 Mo),
+  `manifest.json` (manifeste IIIF) et `metadata.json` (identifiant Rumsey, URL, dimensions, champs de la notice).
+- **Script** : `uv run python scripts/download_jaeger_rumsey.py` (reprise automatique, réessais, pause entre requêtes).
+- ⚠️ La requête IIIF `full/full/0/default.jpg` est plafonnée à 1536 px par le serveur : ne pas s'en servir pour l'analyse.
+- ⚠️ Chaque image montre **l'atlas ouvert** (reliure, marges, pli central) : rogner au cadre de la carte avant inférence.
+- **Droits** : à relever sur le site de la collection avant toute rediffusion (non vérifié ici) ; les images ne sont pas versionnées dans le dépôt.
+
+## `cassini_bnf_ign/`
+
+- Service : `https://data.geopf.fr/wmts` (ouvert, sans clé ; conditions d'utilisation : https://cartes.gouv.fr/cgu).
+- `wmts_capabilities.xml` : capacités complètes ; `*.layer.xml` : extrait des deux couches Cassini.
+  - `BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI` — « Carte de Cassini » (BnF), PNG, pyramide `PM_6_14` (zooms 6 à 14).
+  - `AN-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI` — « Carte de Cassini – exemplaire du roi », JPEG, `PM_0_14`.
+- `f52_clermont/cassini_bnf_ign_f52_z14_epsg3857.tif` : extrait au zoom 14 de l'emprise de la vérité terrain de la feuille 52
+  (fenêtre 686000, 6492000 – 767000, 6544000 en EPSG:2154), GeoTIFF en EPSG:3857. Commande :
+  `PROJ_DATA=/Applications/QGIS.app/Contents/Resources/qgis/proj /Applications/QGIS.app/Contents/MacOS/gdal_translate -of GTiff -co COMPRESS=DEFLATE -co PREDICTOR=2 -co TILED=YES -projwin 686000 6544000 767000 6492000 -projwin_srs EPSG:2154 "WMTS:https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetCapabilities,layer=BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI" sortie.tif`
+
+## Sources non récupérées
+
+| Source | URL | Ce qui manque |
+|---|---|---|
+| Cassini — Library of Congress | https://www.loc.gov/resource/g5830m.ghl00001/?sp=1&st=grid | **résolu le 2026-11-29** : JP2 pleine résolution sur `tile.loc.gov`, script `scripts/download_cassini_loc.py` → `cassini_loc/csNNNNNN.jp2` + `index.json` |
+| Cassini — Gallica | https://gallica.bnf.fr/selections/fr/html/carte-de-cassini | liste des feuilles et identifiants ark |
+| Planche 52 — Didomena | https://didomena.ehess.fr/concern/data_sets/r781wg41t (doi:10.25721/65a8-5q97) | données vectorielles + projet QGIS ; EHESS en panne le 2026-11-29 → veille quotidienne `scripts/watch_didomena.sh` |
+
+Déjà disponibles localement pour Cassini (dossier du stage 2024, non versionné) : vérité terrain de la feuille 52
+(`resources/ground_truths/`), 550 998 détections sur l'exemplaire LoC (`cassini.gpkg`), poids du modèle.
+
+## Jeux de données liés (non téléchargés)
+
+- **CaSiDD** — Cartographic Sign Detection Dataset, Petitpierre & Jiang, 2025, doi:10.5281/zenodo.16278380
+  (796 extraits de cartes, 18 750 signes annotés, d'après l'article).
+- **Semap** — Semantic Segmentation Map Dataset, Petitpierre, Gomez Donoso & Kriesel, 2025, doi:10.5281/zenodo.16164781.
+- **Cocass augmented** — jeu d'entraînement et de test Cassini du stage 2024, pré-release de `github.com/CRH-EHESS/cocass-benchmarking`.

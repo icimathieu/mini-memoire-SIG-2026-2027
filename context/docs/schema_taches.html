@@ -1,0 +1,190 @@
+<title>Pictogrammes et toponymes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: technical diagram for a seminar and a code repository
+   IDEA a task matrix: columns are the four tasks, rows are the three architectures, boxes span the tasks they cover
+   PICTURE the matrix diagram, full width under the title
+   COLOUR white ground, ink #16202c, done = green #2f7d4f, to do = vermilion #c8361d (Cassini engraving red)
+   TYPE IBM Plex Sans throughout
+   LAYOUT title + one-line claim, diagram full width, then two columns: experiments table and measures */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10161e);--ink:light-dark(#16202c,#e6ebf1);--mute:light-dark(#5b6675,#9aa6b4);--rule:light-dark(#d9dee5,#2a3441);--done:light-dark(#2f7d4f,#6cc492);--todo:light-dark(#c8361d,#ff7a62);--doneTint:light-dark(#eaf4ee,#15271d);--todoTint:light-dark(#fbece8,#2c1814);--box:light-dark(#ffffff,#16202c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 10px;font-weight:700;max-width:22ch}
+.lede{font-size:17px;max-width:68ch;margin:0;color:var(--ink)}
+.lede b{color:var(--todo);font-weight:600}
+figure{margin:24px 0 0}
+.scroll{overflow-x:auto}
+.scroll svg{display:block;min-width:900px;width:100%;height:auto}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px;max-width:90ch}
+svg text{font-family:"IBM Plex Sans",system-ui,sans-serif;fill:currentColor}
+.cols{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);border-top:1px solid var(--rule)}
+h2{font-size:22px;line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td.t{white-space:nowrap;font-weight:600}
+.k{font-weight:600;white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 7px;border-radius:4px}
+.tag.d{background:var(--doneTint);color:var(--done)}
+.tag.o{background:var(--todoTint);color:var(--todo)}
+dl{margin:0}
+dt{font-weight:600;margin-top:12px}
+dd{margin:2px 0 0;color:var(--ink)}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;text-align:left;color:var(--mute)}}
+</style>
+
+<header class="band"><div class="wrap">
+<h1>Quatre tâches, trois façons de les enchaîner</h1>
+<p class="lede">Un lieu symbolisé, c'est un pictogramme et, souvent, un nom. Le stage de 2024 a résolu la partie pictogramme sur Cassini ; le mini-mémoire porte sur <b>la lecture du nom et son liage au signe</b>, puis sur le passage à l'atlas de Jaeger.</p>
+
+<figure>
+<div class="scroll">
+<svg id="schema" viewBox="0 0 1070 600" role="img" aria-label="Matrice : colonnes T1 détection des pictogrammes, T2 classification, T3 détection et lecture des toponymes, T4 liage. T1 et T2 sont faits pour Cassini, T3 et T4 restent à faire. Trois architectures vont d'une entrée commune (feuille découpée en tuiles) à une sortie commune (base des lieux) : A end-to-end couvre les quatre tâches d'un bloc ; B1 fait YOLO et OCR en parallèle puis un appariement, avec une seconde passe du toponyme vers le pictogramme ; B2 fait YOLO puis envoie une vignette à un modèle vision-langage qui lit le nom.">
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--todo)"/></marker>
+</defs>
+
+<!-- colonnes des tâches -->
+<rect x="200" y="14" width="200" height="530" rx="6" fill="var(--doneTint)"/>
+<rect x="410" y="14" width="200" height="530" rx="6" fill="var(--doneTint)"/>
+<rect x="620" y="14" width="200" height="530" rx="6" fill="var(--todoTint)"/>
+<rect x="830" y="14" width="200" height="530" rx="6" fill="var(--todoTint)"/>
+<g font-size="14" font-weight="600" text-anchor="middle">
+<text x="300" y="38">T1 · Détection</text><text x="300" y="55" font-weight="400" font-size="12.5">des pictogrammes</text>
+<text x="510" y="38">T2 · Classification</text><text x="510" y="55" font-weight="400" font-size="12.5">des pictogrammes</text>
+<text x="720" y="38">T3 · Toponymes</text><text x="720" y="55" font-weight="400" font-size="12.5">détection + lecture</text>
+<text x="930" y="38">T4 · Liage</text><text x="930" y="55" font-weight="400" font-size="12.5">pictogramme ↔ toponyme</text>
+</g>
+<g font-size="12" font-weight="600" text-anchor="middle">
+<text x="300" y="74" style="fill:var(--done)">fait pour Cassini</text>
+<text x="510" y="74" style="fill:var(--done)">fait pour Cassini (16 classes)</text>
+<text x="720" y="74" style="fill:var(--todo)">à faire</text>
+<text x="930" y="74" style="fill:var(--todo)">à faire : cœur du mémoire</text>
+</g>
+
+<!-- étiquettes des lignes -->
+<g font-size="13.5" font-weight="600">
+<text x="16" y="114">Entrée</text>
+<text x="16" y="196">A · End-to-end</text>
+<text x="16" y="276">B1 · Pipeline</text><text x="16" y="293">parallèle</text>
+<text x="16" y="420">B2 · Pipeline</text><text x="16" y="437">séquentiel</text>
+<text x="16" y="516">Sortie</text>
+</g>
+<g font-size="12" fill-opacity=".75">
+<text x="16" y="212" style="fill:var(--mute)">« brutal » : un seul modèle</text>
+<text x="16" y="309" style="fill:var(--mute)">variante (a)</text>
+<text x="16" y="453" style="fill:var(--mute)">variante (b)</text>
+</g>
+
+<!-- entrée -->
+<rect x="200" y="92" width="830" height="36" rx="5" fill="var(--box)" stroke="currentColor"/>
+<text x="615" y="115" font-size="13.5" text-anchor="middle">Feuille entière (~10 000 px) découpée en tuiles 1280 × 1280 avec recouvrement (SAHI, comme au stage)</text>
+
+<!-- bus gauche : entrée vers chaque architecture -->
+<path d="M200,110 H178 V430" fill="none" stroke="currentColor" stroke-width="1.4"/>
+<g stroke="currentColor" stroke-width="1.4" marker-end="url(#ah)">
+<line x1="178" y1="196" x2="198" y2="196"/>
+<line x1="178" y1="282" x2="198" y2="282"/>
+<line x1="178" y1="352" x2="618" y2="352"/>
+<line x1="178" y1="430" x2="198" y2="430"/>
+</g>
+
+<!-- A -->
+<rect x="200" y="174" width="830" height="44" rx="5" fill="var(--box)" stroke="currentColor" stroke-width="1.6"/>
+<text x="615" y="194" font-size="13.5" text-anchor="middle" font-weight="600">Un modèle prédit tout d'un coup : boîte + classe + texte + lien</text>
+<text x="615" y="210" font-size="12" text-anchor="middle" style="fill:var(--mute)">modèle vision-langage sur chaque tuile, ou détecteur à têtes multiples</text>
+
+<!-- B1 -->
+<rect x="200" y="262" width="410" height="40" rx="5" fill="var(--box)" stroke="currentColor" stroke-width="1.6"/>
+<text x="405" y="281" font-size="13.5" text-anchor="middle" font-weight="600">YOLO : détection + classification</text>
+<text x="405" y="296" font-size="12" text-anchor="middle" style="fill:var(--mute)">best.pt du stage, puis fine-tuning Jaeger</text>
+<rect x="620" y="332" width="170" height="40" rx="5" fill="var(--box)" stroke="var(--todo)" stroke-width="1.6"/>
+<text x="705" y="351" font-size="13.5" text-anchor="middle" font-weight="600">Spotting + OCR</text>
+<text x="705" y="366" font-size="12" text-anchor="middle" style="fill:var(--mute)">tout le texte de la tuile</text>
+<rect x="840" y="262" width="190" height="110" rx="5" fill="var(--box)" stroke="var(--todo)" stroke-width="1.6"/>
+<text x="935" y="300" font-size="13.5" text-anchor="middle" font-weight="600">Appariement</text>
+<text x="935" y="318" font-size="12" text-anchor="middle" style="fill:var(--mute)">distance, orientation,</text>
+<text x="935" y="333" font-size="12" text-anchor="middle" style="fill:var(--mute)">typographie ↔ classe,</text>
+<text x="935" y="348" font-size="12" text-anchor="middle" style="fill:var(--mute)">± raisonnement</text>
+<line x1="610" y1="282" x2="838" y2="282" stroke="currentColor" stroke-width="1.4" marker-end="url(#ah)"/>
+<text x="725" y="276" font-size="12" text-anchor="middle">pictos classés</text>
+<line x1="790" y1="352" x2="838" y2="352" stroke="currentColor" stroke-width="1.4" marker-end="url(#ah)"/>
+<text x="815" y="346" font-size="12" text-anchor="middle">noms</text>
+<!-- seconde passe -->
+<path d="M650,372 V392 H440 V304" fill="none" stroke="var(--todo)" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ahr)"/>
+<text x="432" y="324" font-size="12" text-anchor="end" style="fill:var(--todo)">2ᵉ passe : nom lu sans picto</text>
+<text x="432" y="340" font-size="12" text-anchor="end" style="fill:var(--todo)">→ chercher le picto à seuil bas</text>
+
+<!-- B2 -->
+<rect x="200" y="410" width="410" height="40" rx="5" fill="var(--box)" stroke="currentColor" stroke-width="1.6"/>
+<text x="405" y="429" font-size="13.5" text-anchor="middle" font-weight="600">YOLO : détection + classification</text>
+<text x="405" y="444" font-size="12" text-anchor="middle" style="fill:var(--mute)">même modèle que B1</text>
+<rect x="680" y="410" width="350" height="40" rx="5" fill="var(--box)" stroke="var(--todo)" stroke-width="1.6"/>
+<text x="855" y="429" font-size="13.5" text-anchor="middle" font-weight="600">Modèle vision-langage lit le nom</text>
+<text x="855" y="444" font-size="12" text-anchor="middle" style="fill:var(--mute)">T3 et T4 en une seule question</text>
+<line x1="610" y1="430" x2="678" y2="430" stroke="currentColor" stroke-width="1.4" marker-end="url(#ah)"/>
+<text x="645" y="424" font-size="12" text-anchor="middle">vignette</text>
+<text x="645" y="466" font-size="12" text-anchor="middle" style="fill:var(--mute)">+ classe, voisins</text>
+
+<!-- bus droit vers la sortie -->
+<g fill="none" stroke="currentColor" stroke-width="1.4">
+<path d="M1030,196 H1050 V516"/>
+<path d="M1030,317 H1050"/>
+<path d="M1030,430 H1050"/>
+</g>
+<line x1="1050" y1="516" x2="1032" y2="516" stroke="currentColor" stroke-width="1.4" marker-end="url(#ah)"/>
+
+<!-- sortie -->
+<rect x="200" y="494" width="830" height="44" rx="5" fill="var(--box)" stroke="currentColor"/>
+<text x="615" y="513" font-size="13.5" text-anchor="middle" font-weight="600">Base géohistorique : 1 lieu = position + classe du picto + toponyme</text>
+<text x="615" y="529" font-size="12" text-anchor="middle" style="fill:var(--mute)">fusion des tuiles, coordonnées carte ; mesure commune : F1 sur les triplets (position, classe, nom)</text>
+
+<text x="200" y="584" font-size="12" style="fill:var(--mute)">Entraînement des pictos (T1, T2) : annotation itérative + données synthétiques (« chimère » QGIS), qui ont relevé les classes rares au stage.</text>
+</svg>
+</div>
+<figcaption>Une boîte couvre les colonnes des tâches qu'elle résout. A traite les quatre tâches d'un bloc ; B1 et B2 réutilisent le YOLO du stage pour T1 et T2 et diffèrent sur T3 et T4. La flèche en pointillé de B1 reproduit la dépendance humaine : un nom repéré sans signe à côté fait chercher le signe.</figcaption>
+</figure>
+</div></header>
+
+<section class="band"><div class="wrap cols" style="padding-top:28px">
+<div>
+<h2>Les expériences, tâche par tâche</h2>
+<table class="stack">
+<thead><tr><th>Tâche</th><th>Expérience</th><th>Données</th></tr></thead>
+<tbody>
+<tr><td class="t" data-l="Tâche">T1 · T2</td><td data-l="Expérience">E1 Baseline : best.pt + SAHI sur la feuille 52</td><td data-l="Données">vérité terrain F52, 4 566 points</td></tr>
+<tr><td class="t" data-l="Tâche">T1 · T2</td><td data-l="Expérience">E2 Réglages SAHI : tuile, recouvrement, seuil 0,1 → 0,7</td><td data-l="Données">F52, scans LoC</td></tr>
+<tr><td class="t" data-l="Tâche">T1 · T2</td><td data-l="Expérience">E3 Zéro-shot sur Jaeger, relevé des erreurs</td><td data-l="Données">2-3 feuilles Jaeger</td></tr>
+<tr><td class="t" data-l="Tâche">T1 · T2</td><td data-l="Expérience">E4 Fine-tuning léger, classes Jaeger ↔ Cassini</td><td data-l="Données">annotation itérative</td></tr>
+<tr><td class="t" data-l="Tâche">T1 · T2</td><td data-l="Expérience">E5 Données synthétiques « façon Jaeger »</td><td data-l="Données">chimère QGIS</td></tr>
+<tr><td class="t" data-l="Tâche">T3</td><td data-l="Expérience">E6 Typologie : casse, abréviations, « Ob. / Mittel / Unter »</td><td data-l="Données">typologies.txt</td></tr>
+<tr><td class="t" data-l="Tâche">T3</td><td data-l="Expérience">E7 OCR de cartes contre modèle vision-langage</td><td data-l="Données">42 093 noms Cassini</td></tr>
+<tr><td class="t" data-l="Tâche">T4</td><td data-l="Expérience">E8 Plus proche voisin, baseline du liage</td><td data-l="Données">F52 + noms</td></tr>
+<tr><td class="t" data-l="Tâche">T4</td><td data-l="Expérience">E9 Appariement enrichi, avec raisonnement</td><td data-l="Données">F52 + noms</td></tr>
+<tr><td class="t" data-l="Tâche">T4</td><td data-l="Expérience">E10 B2 contre B1 sur les mêmes feuilles</td><td data-l="Données">F52, Jaeger</td></tr>
+<tr><td class="t" data-l="Tâche">T1 → T4</td><td data-l="Expérience">E11 Seconde passe : gain en rappel sur T1</td><td data-l="Données">F52</td></tr>
+<tr><td class="t" data-l="Tâche">Tout</td><td data-l="Expérience">E12 A contre B1 et B2, même mesure finale</td><td data-l="Données">F52, Jaeger</td></tr>
+</tbody>
+</table>
+</div>
+<div>
+<h2>Comment on mesure</h2>
+<dl>
+<dt>T1 détection <span class="tag d">stage</span></dt><dd>précision, rappel, F1 à un seuil de distance ou d'IoU</dd>
+<dt>T2 classification <span class="tag d">stage</span></dt><dd>matrice de confusion, F1 par classe et F1 macro : les classes sont très déséquilibrées (2 278 hameaux, 1 moulin à vent sur F52)</dd>
+<dt>T3 toponymes <span class="tag o">nouveau</span></dt><dd>détection du texte en précision et rappel ; lecture en CER et en noms exacts</dd>
+<dt>T4 liage <span class="tag o">nouveau</span></dt><dd>précision et rappel des paires ; part des pictos sans nom laissés seuls à raison</dd>
+<dt>Bout en bout</dt><dd>F1 sur les triplets (position, classe, nom), la seule mesure qui compare A, B1 et B2 à égalité</dd>
+</dl>
+<p class="note">Mesures proposées, à arrêter avant les premiers essais de T3. Détail et indications d'origine : context/docs/experiences.txt.</p>
+</div>
+</div></section>

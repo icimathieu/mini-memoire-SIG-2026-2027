@@ -1,0 +1,40 @@
+{
+  "rumsey_id": "RUMSEY~8~1~362073~90129493",
+  "detail_url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~362073~90129493",
+  "iiif_manifest": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~362073~90129493/manifest",
+  "iiif_image_service": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~362073~90129493",
+  "jp2_url": "https://www.davidrumsey.com/rumsey/download.pl?image=/213/15954056.jp2",
+  "width": 12739,
+  "height": 8533,
+  "fields": {
+    "Author": "Jaeger, Johann Wilhelm Abraham",
+    "Date": "1789",
+    "Short Title": "Feuille LIII Grand Atlas D'Allemagne En LXXXI Feuilles.",
+    "Publisher": "J.W.A. Jaeger",
+    "Publisher Location": "Frankfurt am Main",
+    "Type": "Atlas Map",
+    "Obj Height cm": "52",
+    "Obj Width cm": "58",
+    "Scale 1": "200,000",
+    "Country": [
+      "Germany",
+      "Austria"
+    ],
+    "Full Title": "Feuille LIII Grand Atlas D'Allemagne En LXXXI Feuilles.",
+    "List No": "15954.056",
+    "Series No": "56",
+    "Publication Author": "Jaeger, Johann Wilhelm Abraham",
+    "Pub Date": "1789",
+    "Pub Title": "Grand Atlas D'Allemagne En LXXXI Feuilles.",
+    "Pub Note": "The 81 sheet Grand Atlas d'Allemagne. Relief shown pictorially Publication details from atlas titlepage Shows sheet number within atlas at upper right - \"Feuille LXII.\" Shows scale bar at upper right as \"Echelle de 2 Lieues d'Allemagne.\" Shows engraver's name in margin at lower right - \"Gravé par Berndt.\" Graticule lines show latitude and longitude, and also show which other sheets from the Jaeger atlas should be positioned around this one if making up the the map of Germany as a whole Titled \"Grand Atlas d'Allemagne, en 81 feuilles: par I.G.A. Jaeger, 1789. Fol.\" in the Catalogue of Maps, Prints, Drawings, etc., forming the geographical and topographical collection attached to the Library of his late Majesty King George the third, etc., London, 1829",
+    "Pub List No": "15954.000",
+    "Pub Type": "National Atlas",
+    "Pub Maps": "81",
+    "Pub Height cm": "54",
+    "Pub Width cm": "34",
+    "Image No": "15954056.jp2",
+    "Download 1": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/205/15590016.jp2 target=_blank>Full Image Download in JP2 Format</a>",
+    "Download 2": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>",
+    "Authors": "Jaeger, Johann Wilhelm Abraham"
+  }
+}

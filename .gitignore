@@ -1,0 +1,34 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Travail des stagiaires 2024 (dépôt privé CRH-EHESS, poids, gpkg) : jamais versionné
+Lieux_symbolisés_de_Cassini/
+
+# Données lourdes : on versionne les métadonnées (json, xml, README), pas les images
+*.jp2
+*.tif
+*.tiff
+*.gpkg
+*.zip
+data/**/*.jpg
+data/**/*.png
+
+# Poids et sorties de modèles
+*.pt
+*.onnx
+runs/
+outputs/
+
+# Bibliographie : PDF sous droits, on garde le texte de référence localement seulement
+**/biblio/**/*.pdf
+**/biblio/**/*.txt
+
+# Journaux
+*.log
+
+# Téléchargements en cours
+*.part

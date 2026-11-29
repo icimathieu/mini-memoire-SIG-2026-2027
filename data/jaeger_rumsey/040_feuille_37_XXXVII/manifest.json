@@ -1,0 +1,50 @@
+{
+  "@context" : "http://iiif.io/api/presentation/2/context.json",
+  "@type" : "sc:Manifest",
+  "@id" : "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~362057~90129477/manifest",
+  "label" : "Unknown",
+  "attribution" : "David Rumsey Historical Map Collection",
+  "service" : {
+    "@context" : "http://iiif.io/api/search/1/context.json",
+    "@id" : "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~362057~90129477/search",
+    "profile" : "http://iiif.io/api/search/1/search"
+  },
+  "sequences" : [ {
+    "@type" : "sc:Sequence",
+    "canvases" : [ {
+      "@id" : "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~362057~90129477/canvas/c1",
+      "@type" : "sc:Canvas",
+      "label" : "DEFAULT_LABEL",
+      "description" : "",
+      "thumbnail" : {
+        "@id" : "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~362057~90129477/full/!96,96/0/default.jpg",
+        "format" : "image/jpeg"
+      },
+      "images" : [ {
+        "@type" : "oa:Annotation",
+        "motivation" : "sc:painting",
+        "resource" : {
+          "@id" : "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~362057~90129477/full/!1024,1024/0/default.jpg",
+          "@type" : "dctypes:Image",
+          "service" : {
+            "@context" : "http://iiif.io/api/image/2/context.json",
+            "@id" : "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~362057~90129477",
+            "profile" : "http://iiif.io/api/image/2/level1.json",
+            "protocol" : "http://iiif.io/api/image"
+          },
+          "format" : "image/jpeg",
+          "width" : 12690,
+          "height" : 8547
+        },
+        "on" : "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~362057~90129477/canvas/c1"
+      } ],
+      "width" : 12690,
+      "height" : 8547
+    } ]
+  } ],
+  "logo" : {
+    "@id" : "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+    "format" : "image/png"
+  },
+  "related" : "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~362057~90129477"
+}
