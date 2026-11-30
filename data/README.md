@@ -6,10 +6,10 @@ Relevé du **2026-11-24**. Les images lourdes ne sont pas versionnées : elles s
 | Dossier | Source | État |
 |---|---|---|
 | `jaeger_rumsey/` | *Grand Atlas d'Allemagne en LXXXI feuilles*, J.W.A. Jaeger, Francfort-sur-le-Main, 1789 — David Rumsey Map Collection | ⚠️ inventaire complet, **17 images sur 85** (le serveur a coupé les connexions ensuite ; relancer le script) |
-| `cassini_bnf_ign/` | Carte de Cassini, exemplaire BnF géoréférencé par l'IGN (2025), flux WMTS de la Géoplateforme | ✅ capacités du service + extrait de la feuille 52 (12 193 × 7 876 px, 250 Mo) |
-| `cassini_loc/` | Carte de Cassini, exemplaire de la Library of Congress (utilisé pour les stages 2024) | ❌ accès automatique refusé (HTTP 403, vérification Cloudflare) |
+| `cassini_bnf_ign/` | Carte de Cassini, exemplaire BnF géoréférencé par l'IGN (2025), flux WMTS de la Géoplateforme | ✅ capacités du service + extrait de la feuille 52 (12 193 × 7 876 px, 250 Mo) + `cassini_bnf_ign.wmts.xml` (toute la France, lisible par GDAL/QGIS sans téléchargement) |
+| `cassini_loc/` | Carte de Cassini, exemplaire de la Library of Congress (utilisé pour les stages 2024) | ✅ 174 feuilles JP2 (cs000001–cs000175 sauf cs000160), 2,7 Go, non géoréférencées — `scripts/download_cassini_loc.py` |
 | `cassini_bnf_gallica/` | Carte de Cassini, exemplaire source de la BnF sur Gallica | ❌ accès automatique refusé (HTTP 403, blocage Cloudflare) |
-| `cassini_f52_didomena/` | Données SIG de la planche n° 52 de Cassini (Didomena, EHESS) | ❌ connexion réinitialisée par le serveur à chaque essai |
+| `cassini_f52_didomena/` | Données SIG de la planche n° 52 de Cassini (Didomena, EHESS) | ✅ récupéré le 2026-11-30 (CC BY 3.0 FR) : lieux, **toponymes liés aux lieux**, réseaux, raster géoréférencé — voir `cassini_f52_didomena/README.md` |
 
 ## `jaeger_rumsey/`
 
@@ -34,6 +34,8 @@ Relevé du **2026-11-24**. Les images lourdes ne sont pas versionnées : elles s
   - `AN-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI` — « Carte de Cassini – exemplaire du roi », JPEG, `PM_0_14`.
 - `f52_clermont/cassini_bnf_ign_f52_z14_epsg3857.tif` : extrait au zoom 14 de l'emprise de la vérité terrain de la feuille 52
   (fenêtre 686000, 6492000 – 767000, 6544000 en EPSG:2154), GeoTIFF en EPSG:3857. Commande :
+- `cassini_bnf_ign.wmts.xml` : description GDAL du flux (190 581 × 185 932 px à 9,55 m/px en EPSG:3857) ; s'ouvre dans QGIS
+  ou se découpe par emprise avec `gdal_translate -projwin … cassini_bnf_ign.wmts.xml sortie.tif`. Ne pas tout télécharger (~35 Gpx).
   `PROJ_DATA=/Applications/QGIS.app/Contents/Resources/qgis/proj /Applications/QGIS.app/Contents/MacOS/gdal_translate -of GTiff -co COMPRESS=DEFLATE -co PREDICTOR=2 -co TILED=YES -projwin 686000 6544000 767000 6492000 -projwin_srs EPSG:2154 "WMTS:https://data.geopf.fr/wmts?SERVICE=WMTS&VERSION=1.0.0&REQUEST=GetCapabilities,layer=BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI" sortie.tif`
 
 ## Sources non récupérées
@@ -42,7 +44,6 @@ Relevé du **2026-11-24**. Les images lourdes ne sont pas versionnées : elles s
 |---|---|---|
 | Cassini — Library of Congress | https://www.loc.gov/resource/g5830m.ghl00001/?sp=1&st=grid | **résolu le 2026-11-29** : JP2 pleine résolution sur `tile.loc.gov`, script `scripts/download_cassini_loc.py` → `cassini_loc/csNNNNNN.jp2` + `index.json` |
 | Cassini — Gallica | https://gallica.bnf.fr/selections/fr/html/carte-de-cassini | liste des feuilles et identifiants ark |
-| Planche 52 — Didomena | https://didomena.ehess.fr/concern/data_sets/r781wg41t (doi:10.25721/65a8-5q97) | données vectorielles + projet QGIS ; EHESS en panne le 2026-11-29 → veille quotidienne `scripts/watch_didomena.sh` |
 
 Déjà disponibles localement pour Cassini (dossier du stage 2024, non versionné) : vérité terrain de la feuille 52
 (`resources/ground_truths/`), 550 998 détections sur l'exemplaire LoC (`cassini.gpkg`), poids du modèle.

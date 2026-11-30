@@ -1,0 +1,18 @@
+<GDAL_WMTS>
+  <GetCapabilitiesUrl>https://data.geopf.fr/wmts?SERVICE=WMTS&amp;VERSION=1.0.0&amp;REQUEST=GetCapabilities</GetCapabilitiesUrl>
+  <Layer>BNF-IGNF_GEOGRAPHICALGRIDSYSTEMS.CASSINI</Layer>
+  <Style>normal</Style>
+  <TileMatrixSet>PM_6_14</TileMatrixSet>
+  <DataWindow>
+    <UpperLeftX>-711877.1536768767</UpperLeftX>
+    <UpperLeftY>6779161.820098097</UpperLeftY>
+    <LowerRightX>1109053.50727527</LowerRightX>
+    <LowerRightY>5002660.181836709</LowerRightY>
+  </DataWindow>
+  <BandsCount>4</BandsCount>
+  <DataType>Byte</DataType>
+  <Cache />
+  <UnsafeSSL>false</UnsafeSSL>
+  <ZeroBlockHttpCodes>204,404</ZeroBlockHttpCodes>
+  <ZeroBlockOnServerException>true</ZeroBlockOnServerException>
+</GDAL_WMTS>

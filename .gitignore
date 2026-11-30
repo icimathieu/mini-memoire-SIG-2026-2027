@@ -32,3 +32,8 @@ outputs/
 
 # Téléchargements en cours
 *.part
+
+# PDF et polices des jeux de données tiers (posters, publications)
+data/**/*.pdf
+data/**/*.ttf
+data/cassini_f52_didomena/cassini52_total/publication/
