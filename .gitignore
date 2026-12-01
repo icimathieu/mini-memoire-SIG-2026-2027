@@ -40,3 +40,8 @@ data/cassini_f52_didomena/cassini52_total/publication/
 
 # Release publique Cocass (1,75 Go, retéléchargeable) : jamais versionnée
 data/cocass_release/
+
+# Données de travail des serveurs de calcul (chauffage) : poids, jeux convertis
+weights/
+data/cocass_val/
+data/yolass_val/
