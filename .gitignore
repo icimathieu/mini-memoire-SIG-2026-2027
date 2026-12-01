@@ -45,3 +45,4 @@ data/cocass_release/
 weights/
 data/cocass_val/
 data/yolass_val/
+/run_*.sh
