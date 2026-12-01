@@ -53,4 +53,5 @@ Déjà disponibles localement pour Cassini (dossier du stage 2024, non versionn�
 - **CaSiDD** — Cartographic Sign Detection Dataset, Petitpierre & Jiang, 2025, doi:10.5281/zenodo.16278380
   (796 extraits de cartes, 18 750 signes annotés, d'après l'article).
 - **Semap** — Semantic Segmentation Map Dataset, Petitpierre, Gomez Donoso & Kriesel, 2025, doi:10.5281/zenodo.16164781.
-- **Cocass augmented** — jeu d'entraînement et de test Cassini du stage 2024, pré-release de `github.com/CRH-EHESS/cocass-benchmarking`.
+- **Cocass augmented** — pré-release de `github.com/CRH-EHESS/cocass-benchmarking` : `Cocass.zip` (1,75 Go), 3 000 extraits réels
+  (feuilles 6, 8, 52, 165) + 3 000 synthétiques + annotations COCO. **Sans** le jeu de test F009 ni la version augmentée.

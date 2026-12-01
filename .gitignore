@@ -37,3 +37,6 @@ outputs/
 data/**/*.pdf
 data/**/*.ttf
 data/cassini_f52_didomena/cassini52_total/publication/
+
+# Release publique Cocass (1,75 Go, retéléchargeable) : jamais versionnée
+data/cocass_release/
