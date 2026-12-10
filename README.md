@@ -5,24 +5,42 @@ Il repart du travail de détection et de classification des pictogrammes sur la 
 le prolonge vers la lecture des toponymes et leur liage aux pictogrammes, et teste le passage à l'atlas de
 J.W.A. Jaeger (Francfort, 1789).
 
-![Tâches et architectures](context/docs/schema_taches.svg)
+![Stratégies envisagées : traitements et données échangées](context/docs/schema_pipelines.png)
 
 ## Contenu
 
 | Chemin | Rôle |
 |---|---|
-| `context/docs/schema_taches.html` (+ `.svg`) | tâches, architectures comparées, expériences et mesures prévues |
-| `context/docs/typologies.txt` | typologie des pictogrammes et des toponymes (Cassini, Jaeger) |
+| `context/docs/schema_pipelines.png` (`scripts/schema_pipelines.py`) | stratégies A, B1, B2 : traitements en boîtes, données sur les flèches |
+| `context/docs/schema_taches.html` (+ `.svg`) | archive : tâches, architectures, expériences et mesures prévues |
+| `context/docs/jaeger_observations.txt` | premières observations sur Jaeger (piste mise de côté) |
 | `data/README.md` | sources, licences, commandes de récupération des données |
 | `scripts/download_jaeger_rumsey.py` | 85 images de l'atlas de Jaeger (David Rumsey Map Collection) |
 | `scripts/download_cassini_loc.py` | feuilles de Cassini, exemplaire de la Library of Congress |
 | `scripts/augment_cocass.py` | régénère le jeu d'entraînement augmenté du stage (`Cocass_aug`) depuis la release publique |
+| `scripts/coco2yolo.py`, `scripts/baseline_val.py`, `scripts/zeroshot_sahi.py` | conversion COCO→YOLO, validation du modèle du stage, inférence SAHI sur une image entière |
+| `scripts/run_etapes_1_2.sh` | lanceur des étapes 1-2 sur GPU (enchaîne les trois scripts ci-dessus, avec les réglages utilisés) |
+| `scripts/build_f52_gt.py` | vérité terrain T1-T4 de la feuille 52 (lieux, toponymes, liens) en pixels + tuiles 1280 px → `data/f52_gt/` |
+| `scripts/link_oracle.py` | liage toponyme → lieu à détection parfaite (règles de proximité, niveau de référence) |
+| `typologie_cas_cassini.xlsx` (`scripts/build_typologie.py`) | typologie des cas sur la F52, avec vignettes : pictogrammes et leurs combinaisons, toponymes, liage, erreurs YOLO (étapes 1-2), erreurs des règles de proximité |
 | `scripts/planche_contact.py` | planche contact des JP2 d'un dossier (repérage des feuilles) |
 | `scripts/watch_didomena.sh` | veille quotidienne utilisée pendant la panne de Didomena (EHESS), retirée depuis |
 | `data/cassini_f52_didomena/` | planche 52 vectorisée (CC BY 3.0 FR) : lieux, toponymes liés, réseaux |
 
 Les images, les poids des modèles et les données du stage ne sont pas versionnés (taille, droits) :
-les scripts permettent de les récupérer.
+les scripts permettent de les récupérer. Une copie complète des données et des sorties est sur le dataset Hugging Face **privé** `brouillonbrutal/mini-memoire-SIG-2026-2027`
+(même arborescence ; voir `data/README.md`). Les poids `best.pt` du stage n'y sont pas : ils sont à demander aux auteurs du stage.
+
+## Visualiseur de la feuille 52
+
+Carte entière avec lieux, toponymes, liens et pré-classification des cas difficiles (données non versionnées, ~35 Mo) :
+
+```
+uv run python scripts/build_f52_viewer_data.py outputs/viewer_f52 --tile 1024 && cp context/docs/viewer_f52.html outputs/viewer_f52/index.html
+uv run python -m http.server 8000 -d outputs/viewer_f52
+```
+
+puis ouvrir http://localhost:8000 (un simple double-clic sur le fichier HTML ne suffit pas : le navigateur bloque la lecture de `f52.json`).
 
 ## Environnement
 

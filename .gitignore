@@ -46,3 +46,8 @@ weights/
 data/cocass_val/
 data/yolass_val/
 /run_*.sh
+data/f52_gt/tiles/
+data/f52_gt/*.jpg
+
+# Mémoire de travail de l agent (notes internes) : jamais versionnée
+/CLAUDE.md

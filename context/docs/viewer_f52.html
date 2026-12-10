@@ -1,0 +1,192 @@
+<title>Cassini feuille 52</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, quiet and exact
+   IDEA the engraver's sheet on a light table, with its own "explication des signes" beside it
+   PICTURE the sheet itself, pannable, with places, names and their links drawn over it
+   COLOUR paper ground, iron-gall ink, Cassini town red for selection, one hue per class
+   TYPE IM Fell English (18th-c. roman) for titles + Source Sans 3 for the working text
+   LAYOUT laptop: legend column left, sheet fills the rest; phone: sheet on top, legend below */
+:root{color-scheme:light dark;--bg:light-dark(#f3eee3,#17140f);--panel:light-dark(#fbf8f1,#211d17);--ink:light-dark(#1f1a14,#ece5d6);--soft:light-dark(#6b6052,#a89d8b);--line:light-dark(#d9cfbd,#3a3328);--red:light-dark(#b3242b,#ff6b6b);--hi:light-dark(#efe4cf,#2e281f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Source Sans 3",system-ui,sans-serif;overflow:hidden}
+.app{display:grid;grid-template-columns:minmax(300px,360px) 1fr;height:100%}
+aside{background:var(--panel);border-right:1px solid var(--line);overflow-y:auto;padding:18px max(16px,env(safe-area-inset-left,0px)) 24px 18px}
+h1{font:400 32px/1.05 "IM Fell English",Georgia,serif;letter-spacing:-.01em;margin:0 0 4px}
+h2{font:400 21px/1.1 "IM Fell English",Georgia,serif;margin:22px 0 8px}
+.src{color:var(--soft);font-size:13px;margin:0}
+.src a{color:inherit}
+.map{position:relative;overflow:hidden;background:#d8cfbd;touch-action:none;cursor:grab}
+.map.drag{cursor:grabbing}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tools{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:calc(12px + env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:6px}
+.tools button,.nav button{font:600 15px "Source Sans 3",sans-serif;min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;cursor:pointer}
+.tools button:hover,.nav button:hover{background:var(--hi)}
+.scale{position:absolute;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--panel) 88%,transparent);padding:4px 8px;border-radius:6px;font-size:13px}
+.layers{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px}
+label{display:flex;align-items:center;gap:6px;cursor:pointer}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--red)}
+.cls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.cl{display:grid;grid-template-columns:44px 1fr;gap:8px;align-items:center;padding:4px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer;text-align:left;color:var(--ink);font:inherit}
+.cl img{width:44px;height:44px;border-radius:4px;display:block;border:3px solid var(--c)}
+.cl b{display:block;font-size:13px;font-weight:600;line-height:1.15}
+.cl span{font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.cl.off{opacity:.35}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.mini{font:600 13px "Source Sans 3",sans-serif;border:0;background:none;color:var(--red);cursor:pointer;padding:4px}
+.grp{font-size:13px;color:var(--soft);margin:12px 0 4px}
+.case{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:7px 9px;border:1px solid transparent;border-radius:7px;background:none;color:var(--ink);font:inherit;cursor:pointer}
+.case:hover{background:var(--hi)}
+.case[aria-pressed=true]{background:var(--hi);border-color:var(--red)}
+.case em{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums;white-space:nowrap}
+.nav{display:flex;gap:8px;align-items:center;margin-top:8px}
+.nav span{flex:1;text-align:center;font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums}
+.info{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg);margin-top:8px}
+.info .t{font:400 24px/1.1 "IM Fell English",Georgia,serif}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:8px 0 0;font-size:14px}
+.info dt{color:var(--soft)}
+.info dd{margin:0}
+.tag{display:block;font-size:13px;margin-top:6px;padding-left:10px;border-left:3px solid var(--red)}
+input[type=search]{width:100%;font:16px "Source Sans 3",sans-serif;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hits{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.hits button{font:14px "Source Sans 3",sans-serif;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);padding:4px 8px;cursor:pointer}
+@media(max-width:760px){body{overflow:auto}.app{grid-template-columns:1fr;grid-template-rows:62svh auto;height:auto}.map{order:-1}aside{border-right:0;border-top:1px solid var(--line);padding:16px max(16px,env(safe-area-inset-right,0px)) 32px max(16px,env(safe-area-inset-left,0px))}}
+</style>
+
+<div class="app">
+  <aside>
+    <h1>Cassini, feuille 52</h1>
+    <p class="src">Clermont · lieux, toponymes et liens de la vectorisation <a href="https://doi.org/10.25721/65a8-5q97">GeoHistoricalData 2019</a> (CC BY 3.0 FR), sur l'ancienne numérisation BnF, 5,59 m par pixel.</p>
+    <div class="layers">
+      <label><input type="checkbox" id="lyP" checked> Lieux</label>
+      <label><input type="checkbox" id="lyL" checked> Toponymes</label>
+      <label><input type="checkbox" id="lyK" checked> Liens</label>
+    </div>
+
+    <h2>Ce qui est sélectionné</h2>
+    <div class="info" id="info"><div class="t">Cliquez un lieu ou un nom</div><p class="src" style="margin-top:6px">Cercle de couleur = lieu (pictogramme), carré blanc = début d'un toponyme, trait = lien nom → lieu. Glisser pour déplacer, molette ou pincement pour zoomer.</p></div>
+
+    <h2>Cas à étudier</h2>
+    <div id="cases"></div>
+    <div class="nav"><button id="prev" aria-label="Cas précédent">←</button><span id="pos">aucun cas choisi</span><button id="next" aria-label="Cas suivant">→</button></div>
+
+    <h2>Chercher un nom</h2>
+    <input type="search" id="q" placeholder="ex. Thiers, chez, Mn" autocomplete="off">
+    <div class="hits" id="hits"></div>
+
+    <div class="row"><h2>Signes de la carte</h2><span><button class="mini" id="all">tout</button><button class="mini" id="none">rien</button></span></div>
+    <div class="cls" id="cls"></div>
+    <p class="src" style="margin-top:8px">Vignette = un exemple réel, pris sur la feuille. Cliquer une classe la masque.</p>
+  </aside>
+  <div class="map" id="map"><canvas id="cv"></canvas>
+    <div class="tools"><button id="zin" aria-label="Zoomer">+</button><button id="zout" aria-label="Dézoomer">−</button><button id="fit" aria-label="Vue d'ensemble">⤢</button></div>
+    <div class="scale" id="scale"></div>
+  </div>
+</div>
+
+<script>
+{
+const COL={hameau:"#e8590c",maison:"#7048e8",moulin_a_eau:"#1c7ed6",clocher:"#d6336c",chateau:"#2f9e44",chapelle:"#f59f00",autre:"#495057",gentilhommiere:"#0ca678",calvaire_ou_oratoire:"#ae3ec9",bourg:"#c92a2a",ville:"#a61e4d",abbaye:"#5c940d",cabane:"#15aabf",justice:"#111111",prieure:"#74b816",moulin_a_vent:"#1864ab",fort:"#868e96"};
+const NOM={hameau:"Hameau",maison:"Maison",moulin_a_eau:"Moulin à eau",clocher:"Clocher (paroisse)",chateau:"Château",chapelle:"Chapelle",autre:"Autre",gentilhommiere:"Gentilhommière",calvaire_ou_oratoire:"Calvaire, oratoire",bourg:"Bourg",ville:"Ville",abbaye:"Abbaye",cabane:"Cabane",justice:"Justice",prieure:"Prieuré",moulin_a_vent:"Moulin à vent",fort:"Fort"};
+const CASES=[
+ ["Liage nom → lieu",[["liage_difficile","Proximité en échec même avec la longueur du nom (règle D)"],["plus_proche_trompeur","Le lieu le plus proche du début du nom n'est pas le bon (règle A)"],["loin","Nom à plus de 100 px (≈ 560 m) de son lieu"],["sans_nom","Lieu sans nom : seul le pictogramme le signale"],["plusieurs_noms","Lieu qui porte plusieurs étiquettes"]]],
+ ["Lecture du nom",[["abreviation","Nom abrégé : St, Mn, Gd, Pt, Ch…"],["chez","Forme « chez X »"],["deux_lignes","Nom sur deux lignes"],["lecture_incertaine","Lecture jugée incertaine par Didomena"],["non_visible","Étiquette marquée invisible"]]],
+ ["Pictogrammes",[["classe_rare","Classe à moins de 40 exemples"],["dense","Au moins 4 autres lieux à moins de 60 px"],["chef_lieu","Chef-lieu : grand nom, souvent loin du signe"],["lieu_incertain","Lieu jugé incertain par Didomena"],["ruine","Lieu en ruine"]]],
+ ["Données",[["erreur_saisie","Erreur de saisie (étiquette hors feuille)"]]]];
+const TAGTXT=Object.fromEntries(CASES.flatMap(g=>g[1]));
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const map=$("map"),cv=$("cv"),ctx=cv.getContext("2d");
+let D=null,P=[],L=[],byId={},namesOf={},view={s:.1,x:0,y:0},hidden=new Set(),cur=null,sel=null,caseList=[],caseIdx=-1,tiles=new Map(),raf=0;
+
+const draw=()=>{raf=0;if(!D)return;
+ const dpr=devicePixelRatio||1,W=map.clientWidth,H=map.clientHeight;
+ if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+ ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle="#d8cfbd";ctx.fillRect(0,0,W,H);
+ const top=D.levels.length-1,lv=Math.max(0,Math.min(top,Math.floor(Math.log2(1/view.s)+.15)));
+ for(const L2 of top===lv?[top]:[top,lv])drawLevel(L2,W,H);
+ const S=view.s,tx=x=>(x-view.x)*S,ty=y=>(y-view.y)*S,on=$("lyP").checked,onL=$("lyL").checked,onK=$("lyK").checked;
+ const hit=cur?new Set(caseList.map(o=>o.id)):null,rel=new Set();
+ if(hit)for(const o of caseList){if(o.p)rel.add(o.p);(namesOf[o.id]||[]).forEach(l=>rel.add(l.id))}
+ const vis=o=>!hit||hit.has(o.id)||rel.has(o.id);
+ ctx.lineCap="round";
+ if(onK&&(S>.12||hit))for(const l of L){const p=byId[l.p];if(!p||hidden.has(p.c)||(!vis(l)&&S<=.12))continue;
+  ctx.globalAlpha=vis(l)?1:.18;line(tx(l.x),ty(l.y),tx(p.x),ty(p.y),"#fff",3.5);line(tx(l.x),ty(l.y),tx(p.x),ty(p.y),"#1f1a14",1.4)}
+ const r=Math.max(2.5,Math.min(15,17*S));
+ if(on)for(const p of P){if(hidden.has(p.c))continue;ctx.globalAlpha=vis(p)?1:.15;const X=tx(p.x),Y=ty(p.y);if(X<-20||Y<-20||X>W+20||Y>H+20)continue;
+  ctx.beginPath();ctx.arc(X,Y,r,0,7);ctx.lineWidth=r>5?4.5:3;ctx.strokeStyle="#fff";ctx.stroke();ctx.lineWidth=r>5?2.4:2;ctx.strokeStyle=COL[p.c];ctx.stroke()}
+ const q=Math.max(2,Math.min(6,8*S));
+ if(onL)for(const l of L){const p=byId[l.p];if(p&&hidden.has(p.c))continue;ctx.globalAlpha=vis(l)?1:.15;const X=tx(l.x),Y=ty(l.y);if(X<-10||Y<-10||X>W+10||Y>H+10)continue;
+  ctx.fillStyle="#fff";ctx.fillRect(X-q,Y-q,2*q,2*q);ctx.lineWidth=1.3;ctx.strokeStyle="#1f1a14";ctx.strokeRect(X-q,Y-q,2*q,2*q)}
+ ctx.globalAlpha=1;
+ if(sel){const pts=selPts();for(const [x,y] of pts){ctx.beginPath();ctx.arc(tx(x),ty(y),Math.max(14,r+8),0,7);ctx.lineWidth=5;ctx.strokeStyle="#fff";ctx.stroke();ctx.lineWidth=3;ctx.strokeStyle="#e03131";ctx.stroke()}}
+ const m=100/S*D.m,nice=[50,100,200,500,1000,2000,5000,10000].find(v=>v>=m)||m;$("scale").textContent=`${Math.round(nice/D.m*S)} px ≈ ${nice>=1000?nice/1000+" km":nice+" m"} · niveau ${lv}`};
+const line=(a,b,c,d,col,w)=>{ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.strokeStyle=col;ctx.lineWidth=w;ctx.stroke()};
+const drawLevel=(lv,W,H)=>{const T=D.tile*2**lv,S=view.s,info=D.levels[lv];
+ const x0=Math.max(0,Math.floor(view.x/T)),y0=Math.max(0,Math.floor(view.y/T)),x1=Math.min(info.nx-1,Math.floor((view.x+W/S)/T)),y1=Math.min(info.ny-1,Math.floor((view.y+H/S)/T));
+ for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const k=`${lv}/${x}_${y}`;let im=tiles.get(k);
+  if(!im){im=new Image();im.onload=req;im.src=`t/${k}.jpg`;tiles.set(k,im)}
+  if(im.complete&&im.naturalWidth)ctx.drawImage(im,(x*T-view.x)*S,(y*T-view.y)*S,im.naturalWidth*2**lv*S,im.naturalHeight*2**lv*S)}};
+const req=()=>{if(!raf)raf=requestAnimationFrame(draw)};
+const selPts=()=>{if(!sel)return[];if(sel.s!==undefined){const p=byId[sel.p];return p?[[sel.x,sel.y],[p.x,p.y]]:[[sel.x,sel.y]]}return[[sel.x,sel.y]]};
+const fit=()=>{const W=map.clientWidth,H=map.clientHeight,s=Math.min(W/D.w,H/D.h)*.96;view={s,x:D.w/2-W/2/s,y:D.h/2-H/2/s};req()};
+const zoomAt=(f,cx,cy)=>{const s2=Math.max(.04,Math.min(3,view.s*f));view.x+=cx/view.s-cx/s2;view.y+=cy/view.s-cy/s2;view.s=s2;req()};
+const goTo=(o,s=1)=>{const pts=o.s!==undefined&&byId[o.p]?[[o.x,o.y],[byId[o.p].x,byId[o.p].y]]:[[o.x,o.y]];const cx=pts.reduce((a,b)=>a+b[0],0)/pts.length,cy=pts.reduce((a,b)=>a+b[1],0)/pts.length;
+ view.s=s;view.x=cx-map.clientWidth/2/s;view.y=cy-map.clientHeight/2/s;select(o)};
+
+const select=o=>{sel=o;const box=$("info");if(!o){box.innerHTML='<div class="t">Rien ici</div>';req();return}
+ const tags=o.k.map(t=>`<span class="tag">${esc(TAGTXT[t]||t)}</span>`).join("");
+ if(o.s!==undefined){const p=byId[o.p];
+  box.innerHTML=`<div class="t">${esc(o.s)}</div><dl><dt>Type</dt><dd>toponyme</dd><dt>Lieu</dt><dd>${p?esc(NOM[p.c]||p.c)+" · "+esc(p.n||"sans nom"):"—"}</dd><dt>Distance</dt><dd>${o.d==null?"—":o.d+" px ≈ "+Math.round(o.d*D.m)+" m"}</dd><dt>Taille</dt><dd>${esc(o.z??"—")}</dd></dl>${tags}`}
+ else{const ns=namesOf[o.id]||[];
+  box.innerHTML=`<div class="t">${esc(NOM[o.c]||o.c)}</div><dl><dt>Nom Didomena</dt><dd>${esc(o.n||"—")}</dd><dt>Type source</dt><dd>${esc(o.t)}</dd><dt>Toponyme(s)</dt><dd>${ns.length?ns.map(l=>esc(l.s)+(l.d==null?"":" ("+l.d+" px)")).join("<br>"):"aucun"}</dd></dl>${tags}`}
+ req()};
+
+const buildCases=()=>{const n={};for(const o of[...P,...L])for(const t of o.k)n[t]=(n[t]||0)+1;
+ $("cases").innerHTML=CASES.map(([g,items])=>`<div class="grp">${esc(g)}</div>`+items.filter(([t])=>n[t]).map(([t,txt])=>`<button class="case" data-t="${t}" aria-pressed="false"><span>${esc(txt)}</span><em>${n[t]}</em></button>`).join("")).join("");
+ $("cases").onclick=e=>{const b=e.target.closest(".case");if(!b)return;const t=b.dataset.t;cur=cur===t?null:t;
+  document.querySelectorAll(".case").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.t===cur)));
+  caseList=cur?[...P,...L].filter(o=>o.k.includes(cur)&&!(o.c&&hidden.has(o.c))).sort((a,b)=>a.y-b.y||a.x-b.x):[];caseIdx=-1;
+  $("pos").textContent=cur?`${caseList.length} cas · → pour commencer`:"aucun cas choisi";req()}};
+const step=d=>{if(!caseList.length)return;caseIdx=(caseIdx+d+caseList.length)%caseList.length;$("pos").textContent=`${caseIdx+1} / ${caseList.length}`;goTo(caseList[caseIdx],1)};
+
+const buildClasses=()=>{const n={};for(const p of P)n[p.c]=(n[p.c]||0)+1;
+ $("cls").innerHTML=D.classes.filter(c=>n[c]).sort((a,b)=>n[b]-n[a]).map(c=>`<button class="cl" data-c="${c}" style="--c:${COL[c]}"><img src="v/${c}.jpg" alt="" loading="lazy"><span><b>${esc(NOM[c])}</b>${n[c]}</span></button>`).join("");
+ $("cls").onclick=e=>{const b=e.target.closest(".cl");if(!b)return;const c=b.dataset.c;hidden.has(c)?hidden.delete(c):hidden.add(c);b.classList.toggle("off",hidden.has(c));req()};
+ $("all").onclick=()=>{hidden.clear();document.querySelectorAll(".cl").forEach(b=>b.classList.remove("off"));req()};
+ $("none").onclick=()=>{D.classes.forEach(c=>hidden.add(c));document.querySelectorAll(".cl").forEach(b=>b.classList.add("off"));req()}};
+
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+$("q").oninput=e=>{const q=norm(e.target.value.trim());if(q.length<2){$("hits").innerHTML="";return}
+ const hs=L.filter(l=>norm(l.s).includes(q)).slice(0,14);
+ $("hits").innerHTML=hs.length?hs.map(l=>`<button data-id="${esc(l.id)}">${esc(l.s)}</button>`).join(""):'<span class="src">aucun nom</span>'};
+$("hits").onclick=e=>{const b=e.target.closest("button");if(b)goTo(byId[b.dataset.id],1)};
+
+const pts=new Map();let moved=0,start=null,pinch=0;
+map.addEventListener("pointerdown",e=>{map.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.offsetX,e.offsetY]);moved=0;start=[e.offsetX,e.offsetY];map.classList.add("drag");
+ if(pts.size===2){const[a,b]=[...pts.values()];pinch=Math.hypot(a[0]-b[0],a[1]-b[1])}});
+map.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;const old=pts.get(e.pointerId),nw=[e.offsetX,e.offsetY];pts.set(e.pointerId,nw);
+ if(pts.size===1){view.x-=(nw[0]-old[0])/view.s;view.y-=(nw[1]-old[1])/view.s;moved+=Math.abs(nw[0]-old[0])+Math.abs(nw[1]-old[1]);req()}
+ else if(pts.size===2){const[a,b]=[...pts.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoomAt(d/pinch,(a[0]+b[0])/2,(a[1]+b[1])/2);pinch=d;moved=99}});
+const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=0;if(!pts.size){map.classList.remove("drag");if(moved<6&&start&&e.type==="pointerup")pick(start[0],start[1])}};
+map.addEventListener("pointerup",up);map.addEventListener("pointercancel",up);
+map.addEventListener("wheel",e=>{e.preventDefault();zoomAt(Math.exp(-e.deltaY*.0015),e.offsetX,e.offsetY)},{passive:false});
+const pick=(sx,sy)=>{const wx=view.x+sx/view.s,wy=view.y+sy/view.s,R=16/view.s;let best=null,bd=R;
+ const pool=[...($("lyP").checked?P.filter(p=>!hidden.has(p.c)):[]),...($("lyL").checked?L:[])];
+ for(const o of pool){const d=Math.hypot(o.x-wx,o.y-wy);if(d<bd){bd=d;best=o}}select(best)};
+$("zin").onclick=()=>zoomAt(1.6,map.clientWidth/2,map.clientHeight/2);
+$("zout").onclick=()=>zoomAt(1/1.6,map.clientWidth/2,map.clientHeight/2);
+$("fit").onclick=fit;$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+["lyP","lyL","lyK"].forEach(i=>$(i).onchange=req);
+addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1);if(e.key==="+")$("zin").click();if(e.key==="-")$("zout").click()});
+const ro=new ResizeObserver(req);ro.observe(map);
+
+fetch("f52.json").then(r=>r.json()).then(d=>{D=d;P=d.places;L=d.labels;for(const o of[...P,...L])byId[o.id]=o;
+ for(const l of L)(namesOf[l.p]=namesOf[l.p]||[]).push(l);buildClasses();buildCases();fit()})
+ .catch(()=>{$("info").innerHTML='<div class="t">Données introuvables</div><p class="src">Le fichier f52.json n\'a pas pu être chargé.</p>'});
+}
+</script>

@@ -1,14 +1,20 @@
 # Données mobilisées
 
 Un sous-dossier par source, puis un sous-dossier par carte ou feuille.
-Relevé du **2026-11-24**. Les images lourdes ne sont pas versionnées : elles se retéléchargent avec les scripts de `scripts/`.
+Relevé du **2026-11-24**, mis à jour le 2026-12-10. Les images lourdes ne sont pas versionnées : elles se retéléchargent avec les scripts de `scripts/`.
+**Copie complète** (images, jeux d'entraînement, vérité terrain, sorties) : dataset Hugging Face **privé** `brouillonbrutal/mini-memoire-SIG-2026-2027`
+(membres de l'organisation), même arborescence que ce dépôt : `hf download brouillonbrutal/mini-memoire-SIG-2026-2027 --repo-type dataset --local-dir .`
 
 | Dossier | Source | État |
 |---|---|---|
-| `jaeger_rumsey/` | *Grand Atlas d'Allemagne en LXXXI feuilles*, J.W.A. Jaeger, Francfort-sur-le-Main, 1789 — David Rumsey Map Collection | ⚠️ inventaire complet, **17 images sur 85** (le serveur a coupé les connexions ensuite ; relancer le script) |
+| `jaeger_rumsey/` | *Grand Atlas d'Allemagne en LXXXI feuilles*, J.W.A. Jaeger, Francfort-sur-le-Main, 1789 — David Rumsey Map Collection | ✅ 85 images sur 85 (1,4 Go) |
+| `f52_gt/` | **Vérité terrain T1-T4 de la feuille 52**, dérivée de `cassini_f52_didomena/` par `scripts/build_f52_gt.py` | ✅ `f52_gt.json` (4 638 lieux, 4 061 toponymes, liens, en pixels du raster Didomena) + `tiles.json` ; tuiles JPG non versionnées (à régénérer ou sur le dataset HF) |
+| `jaeger_mtak/` | Jaeger, **feuille LXXII seule**, exemplaire MTAK (Budapest), feuille à plat 400 dpi | ⚫ téléchargée puis supprimée le 2026-12-01 (rediffusion non autorisée) |
 | `cassini_bnf_ign/` | Carte de Cassini, exemplaire BnF géoréférencé par l'IGN (2025), flux WMTS de la Géoplateforme | ✅ capacités du service + extrait de la feuille 52 (12 193 × 7 876 px, 250 Mo) + `cassini_bnf_ign.wmts.xml` (toute la France, lisible par GDAL/QGIS sans téléchargement) |
 | `cassini_loc/` | Carte de Cassini, exemplaire de la Library of Congress (utilisé pour les stages 2024) | ✅ 174 feuilles JP2 (cs000001–cs000175 sauf cs000160), 2,7 Go, non géoréférencées — `scripts/download_cassini_loc.py` |
 | `cassini_bnf_gallica/` | Carte de Cassini, exemplaire source de la BnF sur Gallica | ❌ accès automatique refusé (HTTP 403, blocage Cloudflare) |
+| `cocass_release/` | Jeu d'entraînement du stage (release « Cocass augmented » de `CRH-EHESS/cocass-benchmarking`, MIT) | ✅ `Cocass/` (6 000 images, COCO) + `Cocass_aug/` régénéré par `scripts/augment_cocass.py` |
+| `casidd/` | CaSiDD v1.0.1 (Petitpierre & Jiang, CC BY 4.0) + détecteur YOLOv10 sans classe | ✅ voir plus bas |
 | `cassini_f52_didomena/` | Données SIG de la planche n° 52 de Cassini (Didomena, EHESS) | ✅ récupéré le 2026-11-30 (CC BY 3.0 FR) : lieux, **toponymes liés aux lieux**, réseaux, raster géoréférencé — voir `cassini_f52_didomena/README.md` |
 
 ## `jaeger_rumsey/`
@@ -45,13 +51,17 @@ Relevé du **2026-11-24**. Les images lourdes ne sont pas versionnées : elles s
 | Cassini — Library of Congress | https://www.loc.gov/resource/g5830m.ghl00001/?sp=1&st=grid | **résolu le 2026-11-29** : JP2 pleine résolution sur `tile.loc.gov`, script `scripts/download_cassini_loc.py` → `cassini_loc/csNNNNNN.jp2` + `index.json` |
 | Cassini — Gallica | https://gallica.bnf.fr/selections/fr/html/carte-de-cassini | liste des feuilles et identifiants ark |
 
-Déjà disponibles localement pour Cassini (dossier du stage 2024, non versionné) : vérité terrain de la feuille 52
-(`resources/ground_truths/`), 550 998 détections sur l'exemplaire LoC (`cassini.gpkg`), poids du modèle.
+Dossier du stage 2024 (dépôt privé CRH-EHESS, **ni ici ni sur le dataset HF**, à demander à ses auteurs) : vérité terrain de la feuille 52
+recalée sur la LoC (`resources/ground_truths/`), 550 998 détections sur l'exemplaire LoC (`cassini.gpkg`), poids du modèle (`best.pt`),
+nécessaires à `scripts/baseline_val.py`, `scripts/zeroshot_sahi.py` et `scripts/build_typologie.py`.
 
-## Jeux de données liés (non téléchargés)
+## Jeux de données liés
 
-- **CaSiDD** — Cartographic Sign Detection Dataset, Petitpierre & Jiang, 2025, doi:10.5281/zenodo.16278380
-  (796 extraits de cartes, 18 750 signes annotés, d'après l'article).
+- **CaSiDD** — Cartographic Sign Detection Dataset, Petitpierre & Jiang, 2025, doi:10.5281/zenodo.16278380, **CC BY 4.0**
+  (images : licence de chaque bibliothèque, voir `license_images.md`). **Téléchargé le 2026-12-08** → `casidd/` (v1.0.1, MD5 vérifiés) :
+  `images.zip` (665 Mo, 796 extraits, non décompressé), `labels.zip` (format YOLO, 18 572 boîtes : 15 048 train / 3 524 val),
+  `classes.txt` (25 classes : les 24 de l'article + `misc`), `yolov10_single_class_model.pt` (détecteur sans classe, pickle → ultralytics seulement).
+  `for f in README.md license_images.md classes.txt labels.zip yolov10_single_class_model.pt images.zip; do curl -sSL -o "casidd/$f" "https://zenodo.org/api/records/19046237/files/$f/content"; done`
 - **Semap** — Semantic Segmentation Map Dataset, Petitpierre, Gomez Donoso & Kriesel, 2025, doi:10.5281/zenodo.16164781.
 - **Cocass augmented** — pré-release de `github.com/CRH-EHESS/cocass-benchmarking` : `Cocass.zip` (1,75 Go), 3 000 extraits réels
   (feuilles 6, 8, 52, 165) + 3 000 synthétiques + annotations COCO. **Sans** le jeu de test F009 ni la version augmentée.

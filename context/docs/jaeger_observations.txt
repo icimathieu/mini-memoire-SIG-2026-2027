@@ -1,0 +1,43 @@
+JAEGER — PREMIÈRES OBSERVATIONS (mises de côté le 2026-12-02 : on se concentre sur Cassini)
+==========================================================================================
+Extrait de l'ancien context/docs/typologies.txt (2026-11-24). La typologie Cassini est désormais dans typologie_cas_cassini.xlsx.
+
+3. JAEGER — PREMIERES OBSERVATIONS, A COMPLETER
+-----------------------------------------------
+Corpus : "Grand Atlas d'Allemagne en LXXXI feuilles", J.W.A. Jaeger, Francfort-sur-le-Main, 1789
+(David Rumsey, Pub List No 15954.000 ; echelle indiquee par la notice : 1:200 000 ;
+barre d'echelle "Echelle de 2 Lieues d'Allemagne"). Images dans data/jaeger_rumsey/.
+
+3.0 Vu le 2026-11-24 sur UN SEUL extrait (feuille VII, centre de la feuille, Pomeranie) —
+    constats visuels, pas encore une typologie :
+  - la numerisation montre l'atlas ouvert : reliure, marges et pli central sont dans l'image
+    -> il faudra rogner au cadre de la carte avant toute inference ;
+  - titre propre a chaque feuille, en francais ("Carte topographique d'Allemagne contenant une
+    partie du Duche de Pomeranie...") ; toponymes en allemand ;
+  - limites territoriales rehaussees a la main en couleur (rouge, vert, bleu, jaune) : ce lisere
+    passe SUR des symboles et des toponymes ;
+  - villes : forme pleine coloree en rouge, parfois avec enceinte ; lieux plus petits : petit
+    symbole vertical (tour/clocher) ou petit carre ; signe en etoile isole (sens a etablir) ;
+  - foret : semis de petits arbres tres dense -> risque de fausses detections, comme chez Cassini ;
+  - toponymes de lieux en italique ; hydronymes et regions en CAPITALES tres espacees, qui
+    traversent la feuille ("FRISCHE  HAFF", "P O M E R A N I E") ;
+  - toponymes coupes sur deux lignes ("Alt / Warp", "Warpi- / sche / See") ;
+  - abreviations et qualificatifs releves : "Alt", "N." (Neu ?), "Gr." (Gross ?), "Zieg."
+    (Ziegelei ?), "krug" -> meme famille de cas que "Ob. / Mittel / Unter". Lectures a confirmer.
+  - legende : pas sur la page de titre (feuille I) ; a chercher sur le plan d'assemblage
+    (004_index_map) et dans les marges.
+
+3.1 Pictogrammes
+  [ ] releve de la legende de l'atlas (existe-t-elle ? sur quelle feuille ?)
+  [ ] table de correspondance classes Jaeger <-> classes Cassini (section 1)
+  [ ] classes propres a Jaeger, sans equivalent chez Cassini
+
+3.2 Toponymes
+  [ ] regles liant style du toponyme (italique, capitales, taille) et rang du lieu
+  [ ] CAS SIGNALE PAR MATHIEU : prefixes "Ob.", "Mittel", "Unter" (Ober- / Mittel- / Unter-)
+      Questions a documenter avec des exemples (feuille, coordonnees pixel, capture) :
+        - le radical est-il ecrit une seule fois et partage par plusieurs pictogrammes ?
+        - chaque pictogramme porte-t-il seulement son prefixe abrege ?
+        - comment reconstituer le nom complet (prefixe + radical) et le rattacher au bon symbole ?
+      -> c'est le cas (d) de la section 2, en version systematique : bon banc d'essai pour le liage.
+  [ ] inventaire des abreviations et qualificatifs (Alt, Neu, Gross, Klein, Ober, Mittel, Unter...)
