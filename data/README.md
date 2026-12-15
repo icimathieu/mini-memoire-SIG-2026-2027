@@ -51,9 +51,9 @@ Relevé du **2026-11-24**, mis à jour le 2026-12-10. Les images lourdes ne sont
 | Cassini — Library of Congress | https://www.loc.gov/resource/g5830m.ghl00001/?sp=1&st=grid | **résolu le 2026-11-29** : JP2 pleine résolution sur `tile.loc.gov`, script `scripts/download_cassini_loc.py` → `cassini_loc/csNNNNNN.jp2` + `index.json` |
 | Cassini — Gallica | https://gallica.bnf.fr/selections/fr/html/carte-de-cassini | liste des feuilles et identifiants ark |
 
-Dossier du stage 2024 (dépôt privé CRH-EHESS, **ni ici ni sur le dataset HF**, à demander à ses auteurs) : vérité terrain de la feuille 52
-recalée sur la LoC (`resources/ground_truths/`), 550 998 détections sur l'exemplaire LoC (`cassini.gpkg`), poids du modèle (`best.pt`),
-nécessaires à `scripts/baseline_val.py`, `scripts/zeroshot_sahi.py` et `scripts/build_typologie.py`.
+Dossier du stage 2024 (dépôt privé CRH-EHESS, non versionné ici) : `cassini.gpkg` (550 998 détections sur l'exemplaire LoC) et les poids `best.pt`,
+nécessaires à `scripts/baseline_val.py`, `scripts/zeroshot_sahi.py` et `scripts/build_typologie.py`, sont sur le **dataset HF privé** (avec l'accord des auteurs) ;
+le reste (code, vérités terrain recalées sur la LoC) est à demander aux auteurs du stage.
 
 ## Jeux de données liés
 

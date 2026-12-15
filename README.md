@@ -29,7 +29,7 @@ J.W.A. Jaeger (Francfort, 1789).
 
 Les images, les poids des modèles et les données du stage ne sont pas versionnés (taille, droits) :
 les scripts permettent de les récupérer. Une copie complète des données et des sorties est sur le dataset Hugging Face **privé** `brouillonbrutal/mini-memoire-SIG-2026-2027`
-(même arborescence ; voir `data/README.md`). Les poids `best.pt` du stage n'y sont pas : ils sont à demander aux auteurs du stage.
+(même arborescence ; voir `data/README.md`). Les poids `best.pt` et `cassini.gpkg` du stage y sont aussi, avec l'accord de ses auteurs (usage interne à l'organisation).
 
 ## Visualiseur de la feuille 52
 
