@@ -7,9 +7,9 @@
 4. Erreurs YOLO : par classe (effectifs Cocass, mAP50-95 et confusions de notre validation) + types d'erreur ;
 5. Erreurs liage : modes d'échec des règles de proximité A (plus proche lieu) et D (boîte de texte estimée), par distance et par classe.
 
-Entrées : `data/f52_gt/f52_gt.json` (scripts/build_f52_gt.py), `data/cocass_release/Cocass/*.json`,
+Entrées : `data/intermediaires/f52_didomena_bnf/f52_gt.json` (scripts/build_f52_gt.py), `data/sources/cocass_release/Cocass/*.json`,
 `outputs/chauffage/baseline_val/metrics.json`, CSV du dossier de stage (lecture seule).
-Usage : uv run python scripts/build_typologie.py [--out typologie_cas_cassini.xlsx]
+Usage : uv run python scripts/build_typologie.py [--out context/docs/typologie_cas_cassini.xlsx]
 """
 
 import argparse
@@ -39,16 +39,16 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 from scipy.spatial import cKDTree
 
-CSV = Path("context/Lieux_symbolisés_de_Cassini/extraction de vignettes WMS/france_cassini_toponyms_types.csv")
-GT = Path("data/f52_gt/f52_gt.json")
-COCASS = Path("data/cocass_release/Cocass")
+CSV = Path("context/Lieux_symbolisés_de_Cassini_(stage)/extraction de vignettes WMS/france_cassini_toponyms_types.csv")
+GT = Path("data/intermediaires/f52_didomena_bnf/f52_gt.json")
+COCASS = Path("data/sources/cocass_release/Cocass")
 METRICS = Path("outputs/chauffage/baseline_val/metrics.json")
-STAGE = Path("context/Lieux_symbolisés_de_Cassini")
+STAGE = Path("context/Lieux_symbolisés_de_Cassini_(stage)")
 STAGE_GT = STAGE / "map-symbols-detection-in-historical-maps/resources/ground_truths/cleaned/f52_highres_detailed_cleaned.geojson"
 FRANCE = STAGE / "extraction de vignettes WMS/france_cassini_toponyms.geojson"
 GPKG = STAGE / "cassini.gpkg"
-RASTER = Path("data/cassini_f52_didomena/cassini52_total/qgis_project/data/original_georeferenced.tif")
-SRC_F52 = "Didomena F52 (doi:10.25721/65a8-5q97), via data/f52_gt/f52_gt.json"
+RASTER = Path("data/sources/cassini_f52_didomena/cassini52_total/qgis_project/data/original_georeferenced.tif")
+SRC_F52 = "Didomena F52 (doi:10.25721/65a8-5q97), via data/intermediaires/f52_didomena_bnf/f52_gt.json"
 
 # ---------------------------------------------------------------- 1. pictogrammes : description condensée de la table
 # (signe, typographie du nom) d'après la colonne « commentaires » du CSV ; « — » = non renseigné dans le CSV
@@ -234,7 +234,7 @@ def notes(ws, row: int, lines: list[str]) -> int:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="typologie_cas_cassini.xlsx")
+    ap.add_argument("--out", default="context/docs/typologie_cas_cassini.xlsx")
     a = ap.parse_args()
 
     gt = json.loads(GT.read_text(encoding="utf-8"))
@@ -435,7 +435,7 @@ def main() -> None:
         rows.append([fam, cas, defi, len(sel), f"=E{len(rows) + 2}/{len(vis)}", ex([lb["text"] for lb in sel][::max(1, len(sel) // 4)]), t3, t4, FR.get(cas, "")])
         imgs.append(v_label(sel[0]) if sel else None)
     # graphie Cassini ≠ nom actuel (chefs-lieux)
-    tri = {f["properties"]["gid"]: f["properties"] for f in json.loads(Path("data/cassini_f52_didomena/cassini52_total/qgis_project/data/triangulated_entities.geojson").read_text(encoding="utf-8"))["features"]}
+    tri = {f["properties"]["gid"]: f["properties"] for f in json.loads(Path("data/sources/cassini_f52_didomena/cassini52_total/qgis_project/data/triangulated_entities.geojson").read_text(encoding="utf-8"))["features"]}
     diff, dlb = [], []
     nchef = 0
     for lb in L:

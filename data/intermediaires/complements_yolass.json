@@ -1,0 +1,2066 @@
+{
+ "info": {
+  "description": "Oublis possibles repérés par YOLASS 1.0, relus à la main",
+  "maj": "2026-12-27 14:36"
+ },
+ "decisions": {
+  "009y000": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      5229.2,
+      3386.5
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:40:21.998Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y001": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "hameau",
+     "centre": [
+      9764.2,
+      2940.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T13:35:09.505Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y002": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "chateau",
+     "centre": [
+      697.5,
+      3720.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:20.925Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y003": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7726.5,
+      5396
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:23.316Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y004": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      1774.6,
+      2157.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:24.565Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y005": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3542.3,
+      6558.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:25.932Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y006": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2349.1,
+      5743.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:26.745Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y007": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      8693.1,
+      1290.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T13:34:59.661Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y008": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "clocher",
+     "centre": [
+      5254.2,
+      2948.6
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:38.276Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y009": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      8883.4,
+      5931.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:39.846Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y010": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      5750.8,
+      4471.2
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:41.002Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y011": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "hameau",
+     "centre": [
+      7495.8,
+      2844
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:48.155Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y012": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2546.2,
+      1022.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:49.805Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y013": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4877.6,
+      4524.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:51.068Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y014": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      6356.6,
+      3009
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:54.379Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y015": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "moulin_a_eau",
+     "centre": [
+      8335.4,
+      2560.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:56.017Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y016": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4344.5,
+      4648
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:57.378Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y017": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      8976.1,
+      2232.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:58.526Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y018": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7072.1,
+      4928.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:54:59.416Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y019": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2698.7,
+      2671.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:00.822Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y020": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "hameau",
+     "centre": [
+      2651.4,
+      5091.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:04.364Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y021": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:06.972Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y022": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2017.3,
+      6997.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:08.753Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y023": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      9480.5,
+      6347.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:10.380Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y024": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3918.1,
+      4692.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:11.592Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y025": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:15.750Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y026": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7515.5,
+      2086.5
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:17.548Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y027": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "hameau",
+     "centre": [
+      9403.5,
+      5648.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:22.677Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y028": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      6737.7,
+      4266.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:24.252Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y029": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7034.7,
+      4847.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:25.193Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y030": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      1496,
+      3780.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:26.182Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y031": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      5919.3,
+      3258.2
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:27.048Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y032": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3846.2,
+      669
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:27.832Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y033": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      5067.6,
+      5961.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:28.936Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y034": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:31.079Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y035": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:32.459Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y036": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4161.4,
+      4276
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:33.448Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y037": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:34.453Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y038": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      5851.3,
+      3703.2
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:35.431Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y039": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7612.5,
+      1347.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:36.333Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y040": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3783,
+      1890
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:37.411Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y041": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3607.8,
+      5710.2
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:38.688Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y042": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4497,
+      5081.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:39.788Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y043": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      6867,
+      4877.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:40.626Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y044": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      9958.5,
+      2381.6
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:41.748Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y045": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3773.8,
+      6328.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:42.631Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y046": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "hameau",
+     "centre": [
+      7873.2,
+      2813.6
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:45.686Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y047": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4314.1,
+      1776.6
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:46.719Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y048": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2133.3,
+      7030.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:47.432Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y049": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "hameau",
+     "centre": [
+      9750.9,
+      3570.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:52.367Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y050": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2570,
+      5150.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:53.331Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y051": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "moulin_a_eau",
+     "centre": [
+      8135.5,
+      2292.5
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:54.777Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y052": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      1239,
+      3465.2
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:56.253Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y053": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "gentilhommiere",
+     "centre": [
+      6983.6,
+      5362.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:58.116Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y054": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7855.9,
+      6188
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:55:59.229Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y055": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      9240.8,
+      5608.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:00.081Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y056": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2291.5,
+      5700.6
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:01.015Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y057": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2276,
+      3187.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:02.323Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y058": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:04.871Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y059": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      6233.4,
+      6190.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:05.835Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y060": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3948.5,
+      6331.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:06.615Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y061": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      6971.6,
+      2467.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:08.166Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y062": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7923.1,
+      5126.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:08.982Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y063": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3411.4,
+      5634.5
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:09.849Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y064": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:13.235Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y065": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:14.283Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y066": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4079.9,
+      6334.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:19.515Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y067": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      5164.4,
+      4066.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:20.331Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y068": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      10804.7,
+      4626.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:21.346Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y069": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:23.333Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y070": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      8001.5,
+      6418.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:24.248Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y071": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:25.343Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y072": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:26.353Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y073": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      1514.9,
+      1717
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:28.026Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y074": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      1489,
+      3584.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:35.088Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y075": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:36.193Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y076": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "cabane",
+     "centre": [
+      6079.7,
+      4365.5
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:41.382Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y077": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      8521.5,
+      2204.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:42.452Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y078": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3982.5,
+      4649.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:43.924Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y079": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:47.015Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y080": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      1700.5,
+      6903.3
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:47.981Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y081": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:48.962Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y082": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:54.086Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y083": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:55.235Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y084": {
+   "feuille": "f009",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      4786.9,
+      1303.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:56.404Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y085": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:57.632Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y086": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:56:58.580Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y087": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:00.719Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "009y088": {
+   "feuille": "f009",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:15.610Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y000": {
+   "feuille": "f006",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      850.9,
+      6989
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:16.730Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y001": {
+   "feuille": "f006",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:17.683Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y002": {
+   "feuille": "f006",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:18.516Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y003": {
+   "feuille": "f006",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      10422,
+      6356.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:20.199Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y004": {
+   "feuille": "f006",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:21.833Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y005": {
+   "feuille": "f006",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:22.772Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y006": {
+   "feuille": "f006",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:23.895Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "006y007": {
+   "feuille": "f006",
+   "ajouts": [
+    {
+     "classe": "autre",
+     "centre": [
+      9513.1,
+      4414.8
+     ]
+    }
+   ],
+   "incertain": false,
+   "vu": true,
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:28.316Z"
+   }
+  },
+  "006y008": {
+   "feuille": "f006",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:29.216Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y000": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      9491.2,
+      6086.2
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:31.503Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y001": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      10706.4,
+      5246.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:32.535Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y002": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      10759.1,
+      4202.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:33.265Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y003": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      10735.8,
+      5822.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:34.879Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y004": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:36.787Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y005": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:38.362Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y006": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "moulin_a_vent",
+     "centre": [
+      3600.1,
+      4081.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T13:34:34.799Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y007": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      2359.6,
+      3448.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:54.123Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y008": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:57:58.853Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y009": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "calvaire_ou_oratoire",
+     "centre": [
+      10555.2,
+      5240.1
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:04.942Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y010": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:06.188Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y011": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:07.740Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y012": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:08.655Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y013": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      7607.6,
+      2264.8
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:09.863Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y014": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:11.440Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y015": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:12.307Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y016": {
+   "feuille": "f008",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:13.202Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "008y017": {
+   "feuille": "f008",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      9003.4,
+      3528.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:16.055Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y000": {
+   "feuille": "f165",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:18.157Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y001": {
+   "feuille": "f165",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:19.035Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y002": {
+   "feuille": "f165",
+   "ajouts": [
+    {
+     "classe": "chapelle",
+     "centre": [
+      4580.6,
+      351.9
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:21.645Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y003": {
+   "feuille": "f165",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:22.539Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y004": {
+   "feuille": "f165",
+   "ajouts": [
+    {
+     "classe": "chapelle",
+     "centre": [
+      842.5,
+      2955.4
+     ]
+    }
+   ],
+   "incertain": false,
+   "vu": true,
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:29.295Z"
+   }
+  },
+  "165y005": {
+   "feuille": "f165",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      326.8,
+      5721.7
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:31.921Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y006": {
+   "feuille": "f165",
+   "ajouts": [
+    {
+     "classe": "chapelle",
+     "centre": [
+      1022.4,
+      2336.4
+     ]
+    }
+   ],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:35.384Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y007": {
+   "feuille": "f165",
+   "ajouts": [],
+   "revue": {
+    "statut": "valide",
+    "groupe": "ajout",
+    "quand": "2026-12-27T10:58:36.251Z"
+   },
+   "incertain": false,
+   "vu": true
+  },
+  "165y008": {
+   "feuille": "f165",
+   "ajouts": [
+    {
+     "classe": "maison",
+     "centre": [
+      3260.5,
+      3518.6
+     ]
+    }
+   ],
+   "incertain": false,
+   "vu": true
+  }
+ }
+}

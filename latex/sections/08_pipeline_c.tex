@@ -1,0 +1,16 @@
+\section{Pipeline C : signes d'abord, puis lecture et liage}
+
+\subsection{Détecter et classer les signes}
+Le détecteur est celui du pipeline B (section~\ref{sec:detection}).
+
+\subsection{Découper une vignette par signe}
+Chaque signe détecté est placé au centre d'une vignette d'environ 300 pixels de côté, assez large pour contenir son nom.
+\todo{vérifier quelle part des noms tient entièrement dans la vignette.}
+
+\subsection{Lire et relier en une seule question}
+Le modèle vision-langage répond à une question : quel nom désigne le signe central ? Il doit pouvoir répondre \enquote{aucun}.
+\todo{choisir le modèle, puis mesurer la lecture et le liage à partir des vraies positions des signes.}
+\todo{tester l'effacement du fond de carte avant la lecture.}
+
+\subsection{Résultat global}
+\todo{F1 des lieux complets (section~\ref{sec:eval-globale}).}

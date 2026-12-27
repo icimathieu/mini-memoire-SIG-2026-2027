@@ -1,0 +1,83 @@
+\section{Pipelines envisagés et évaluation}
+
+\subsection{Trois pipelines}
+
+Nous comparons un modèle unique (A) à deux chaînes d'étapes (B et C). Elles partent de la même feuille et produisent la même sortie : des lieux avec une position, une classe et un nom (figure~\ref{fig:pipelines}).
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  b/.style={draw,rounded corners=2pt,align=center,minimum height=1.05cm,font=\small,inner sep=4pt},
+  n/.style={font=\small\bfseries,anchor=south west,inner sep=0pt},
+  f/.style={-{Stealth[length=2mm]},thin}]
+  \node[b,minimum width=1.9cm] (feuille) at (0,0) {\textbf{Feuille}\\en tuiles};
+  \node[b,minimum width=8cm] (a) at (6.2,2.75) {\textbf{Modèle de bout en bout}\\signes, classes, noms et liens en une fois};
+  \node[b,minimum width=3.4cm] (s1) at (3.9,0.7) {\textbf{Signes et classes}\\détecteur YOLO};
+  \node[b,minimum width=3.4cm] (t1) at (3.9,-0.7) {\textbf{Noms}\\détection et lecture};
+  \node[b,minimum width=3.4cm] (l1) at (8.5,0) {\textbf{Liage}\\un nom par signe};
+  \node[b,minimum width=3.4cm] (s2) at (3.9,-2.75) {\textbf{Signes et classes}\\même détecteur};
+  \node[b,minimum width=3.4cm] (v2) at (8.5,-2.75) {\textbf{Lecture et liage}\\une vignette par signe};
+  \node[b,very thick,minimum width=2.4cm] (sortie) at (12.6,0) {\textbf{Lieux nommés}\\position, classe,\\nom};
+  \node[n] at ([yshift=3pt]a.north west) {A · Un seul modèle};
+  \node[n] at ([yshift=3pt]s1.north west) {B · En parallèle};
+  \node[n] at ([yshift=3pt]s2.north west) {C · À la suite};
+  \draw[f] (feuille.east) -- ++(0.35,0) |- (a.west);
+  \draw[f] (feuille.east) -- ++(0.35,0) |- (s1.west);
+  \draw[f] (feuille.east) -- ++(0.35,0) |- (t1.west);
+  \draw[f] (feuille.east) -- ++(0.35,0) |- (s2.west);
+  \draw[f] (s1.east) -- ++(0.35,0) |- ([yshift=2mm]l1.west);
+  \draw[f] (t1.east) -- ++(0.35,0) |- ([yshift=-2mm]l1.west);
+  \draw[f] (s2) -- (v2);
+  \draw[f] (l1) -- (sortie);
+  \draw[f] (a.east) -| (sortie.north);
+  \draw[f] (v2.east) -| (sortie.south);
+\end{tikzpicture}
+\caption{Les trois pipelines envisagés. Leurs sorties ont la même forme et passent la même évaluation globale.}
+\label{fig:pipelines}
+\end{figure}
+
+\begin{itemize}
+  \item \textbf{A, un seul modèle} : il voit, classe, lit et relie en une seule prédiction.
+  \item \textbf{B, en parallèle} : un détecteur trouve les signes, un autre outil trouve et lit les noms, puis une règle les relie.
+  \item \textbf{C, à la suite} : le détecteur trouve les signes, puis un modèle vision-langage reçoit une vignette autour de chacun et dit quel nom le désigne.
+\end{itemize}
+
+\subsection{Évaluer chaque étape}
+\label{sec:eval-etapes}
+
+Chaque étape est mesurée seule, avec des entrées justes, pour savoir laquelle fait perdre des lieux (tableau~\ref{tab:mesures}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}l>{\hsize=.85\hsize}L>{\hsize=1.15\hsize}L@{}}
+\toprule
+Étape & Question & Mesure \\
+\midrule
+1. Détection & Le signe est-il vu ? & Précision, rappel, mAP ; distance entre les centres \\
+2. Classification & Sa classe est-elle juste ? & F1 par classe, moyenne simple et pondérée, confusions \\
+3. Lecture & Le nom est-il bien lu ? & Taux d'erreur par caractère, part de noms exacts \\
+4. Liage & Le nom est-il relié au bon signe ? & Part de noms bien reliés, signes laissés sans nom à raison \\
+\bottomrule
+\end{tabularx}
+\caption{Mesures par étape, communes aux trois pipelines.}
+\label{tab:mesures}
+\end{table}
+
+Pour le liage, \enquote{entrées justes} veut dire que l'on donne les vraies positions des signes et des noms, que l'on cache le lien et que l'on cherche à le retrouver. C'est le cadre dit \emph{oracle} : ce n'est pas une règle de liage, mais une façon de mesurer cette étape seule.
+
+Le pipeline A ne se découpe pas : on compare seulement ses sorties finales aux mêmes vérités, étape par étape.
+
+\subsection{Évaluer l'ensemble}
+\label{sec:eval-globale}
+
+Les trois pipelines sont comparés sur une même zone et avec une même mesure : le \textbf{F1 des lieux complets}. Un lieu est juste si trois conditions sont réunies :
+\begin{enumerate}
+  \item le signe est au bon endroit ;
+  \item sa classe est la bonne ;
+  \item son nom est le bon, ou l'absence de nom est bien signalée.
+\end{enumerate}
+
+Nous donnons aussi le score sans la classe, puis avec un nom lu à quelques lettres près, pour voir ce que coûte chaque exigence.
+
+\todo{fixer la tolérance de position et la tolérance de lecture.}
+\todo{fixer la zone de test. La feuille 52 est la seule à avoir des noms et des liens, mais les détecteurs actuels l'ont vue à l'entraînement.}

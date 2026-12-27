@@ -1,6 +1,6 @@
 """T4 seul, à détection parfaite (« oracle ») : relier chaque toponyme à son lieu à partir des seules positions, sans `place`.
 
-Entrée : `data/f52_gt/f52_gt.json` (scripts/build_f52_gt.py). On masque le lien et on le prédit :
+Entrée : `data/intermediaires/f52_didomena_bnf/f52_gt.json` (scripts/build_f52_gt.py). On masque le lien et on le prédit :
   A. plus proche lieu du point d'ancrage du toponyme ;
   B. plus proche lieu d'un point décalé par le vecteur médian (toponyme → lieu) appris sur la moitié ouest de la feuille ;
   C. comme B, mais affectation un-à-un globale (algorithme hongrois, coût = distance, lieux sans nom autorisés) ;
@@ -19,7 +19,7 @@ import numpy as np
 from scipy.optimize import linear_sum_assignment
 from scipy.spatial import cKDTree
 
-gt = json.loads(Path("data/f52_gt/f52_gt.json").read_text(encoding="utf-8"))
+gt = json.loads(Path("data/intermediaires/f52_didomena_bnf/f52_gt.json").read_text(encoding="utf-8"))
 P = gt["places"]
 pid = [p["id"] for p in P]
 pxy = np.array([p["xy"] for p in P])

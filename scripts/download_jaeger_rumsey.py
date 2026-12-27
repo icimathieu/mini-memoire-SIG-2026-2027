@@ -5,8 +5,8 @@ image par le lien officiel « Full Image Download in JP2 Format ».
 NB : la requête IIIF full/full est plafonnée à 1536 px par le serveur ; le JP2 est
 l'image maître en pleine résolution (environ 12 700 x 8 800 px, 17 Mo par feuille).
 
-Entrée  : data/jaeger_rumsey/search_pub_list_no_15954.json (inventaire, voir README des données)
-Sortie  : data/jaeger_rumsey/<NNN>_<nom>/{image.jp2, manifest.json, metadata.json}
+Entrée  : data/sources/jaeger_rumsey/search_pub_list_no_15954.json (inventaire, voir README des données)
+Sortie  : data/sources/jaeger_rumsey/<NNN>_<nom>/{image.jp2, manifest.json, metadata.json}
 
 Reprise possible : une feuille dont image.jp2 existe déjà est sautée.
 Usage   : uv run python scripts/download_jaeger_rumsey.py [--limit N] [--pause SECONDES]

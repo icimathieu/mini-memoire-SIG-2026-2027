@@ -1,0 +1,21 @@
+\section{État de l'art}
+
+Voir les signes, lire les noms et relier les deux ont été étudiés séparément. Nous n'avons trouvé aucun travail publié qui lise les toponymes de Cassini ni qui les relie aux pictogrammes.
+
+\subsection{Détecter et classer les signes}
+
+Le stage de 2024 a entraîné et comparé trois détecteurs sur Cassini : YOLOv10x, Faster R-CNN et DETR. YOLOv10x arrive en tête. Sur la feuille 9, jamais vue à l'entraînement, il atteint une précision de 0,92 et un rappel de 0,77 tous signes confondus \parencite{yolass}. Les classes rares y restent mal reconnues.
+
+\textcite{petitpierre2026} détecte des signes sur des cartes d'origines très diverses, puis les classe dans une seconde étape. Il montre aussi qu'un modèle peut s'appuyer sur le fond de carte plutôt que sur le signe. Il ne traite pas les noms.
+
+\subsection{Lire les noms}
+
+La compétition ICDAR 2024 MapText évalue ensemble la détection, la lecture et le regroupement des mots sur des cartes anciennes \parencite{li2024}. Le meilleur système obtient 71,3 sur la collection Rumsey, mais les scores chutent sur le cadastre français : un outil entraîné ailleurs ne se transpose pas tel quel. Le \enquote{liage} y désigne le lien entre les mots d'un même nom, et non entre un nom et un signe.
+
+\subsection{Relier un nom à un signe}
+
+\textcite{budig2016} traitent exactement ce problème, sur des cartes de 1533 à 1805. Relier chaque nom au signe le plus proche, l'un après l'autre, donne environ 26\,\% d'erreurs. Chercher la meilleure affectation d'ensemble, avec un nom par signe, ramène l'erreur moyenne à 3,7\,\% \parencite[chiffres de la thèse,][chap.~4]{budig2018}. Ils partent toutefois de rectangles déjà connus pour les noms et les signes.
+
+\subsection{Une carte sans légende}
+
+Cassini n'a jamais publié de légende \parencite{delanosmith2019,arnaud2024}. Arnaud estime qu'une vingtaine de signes sont communs à toutes les feuilles et qu'une centaine d'autres relèvent des choix de chaque rédacteur. Toute liste de classes est donc une reconstruction, y compris la nôtre.

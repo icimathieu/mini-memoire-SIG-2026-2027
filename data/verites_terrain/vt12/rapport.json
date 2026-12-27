@@ -1,0 +1,58 @@
+{
+ "f006": {
+  "signes": 1085,
+  "fixe": 1048,
+  "variable": 24,
+  "ajout_relu": 13
+ },
+ "f008": {
+  "signes": 3886,
+  "fixe": 3775,
+  "variable": 21,
+  "ajout_relu": 90
+ },
+ "f165": {
+  "signes": 550,
+  "fixe": 496,
+  "variable": 10,
+  "ajout_relu": 44
+ },
+ "f009": {
+  "signes": 2932,
+  "fixe": 2847,
+  "variable": 16,
+  "ajout_relu": 69
+ },
+ "f052": {
+  "signes": 4638,
+  "autre_carre_generique": 70,
+  "fixe": 4530,
+  "variable_boite_stage": 34,
+  "variable_mediane_gold": 4
+ },
+ "synthetiques": {
+  "images": 2925,
+  "signes": 79367,
+  "images_zoom_par_defaut": 18,
+  "zoom_p10_med_p90": [
+   1.05,
+   1.48,
+   2.52
+  ],
+  "facteur_icone": {
+   "hameau": 0.93,
+   "maison": 1.02,
+   "justice": 1.3,
+   "prieure": 1.07,
+   "chapelle": 1.04,
+   "calvaire_ou_oratoire": 1.24,
+   "chateau": 1.12,
+   "gentilhommiere": 0.93,
+   "moulin_a_eau": 0.98,
+   "cabane": 1.74,
+   "abbaye": 1.11,
+   "moulin_a_vent": 1.22,
+   "clocher": 1.07
+  }
+ }
+}

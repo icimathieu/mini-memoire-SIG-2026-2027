@@ -1,0 +1,39 @@
+% Mini-mémoire SIG 2026-2027. Compiler : latexmk (réglages dans latexmkrc)
+% Le brouillon de travail est le document en ligne (lien dans latex/README.md) ; ce dossier en est la version à rendre.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{libertinus}
+\usepackage{microtype}
+\usepackage[french]{babel}
+\usepackage{csquotes}
+\usepackage{graphicx,booktabs,tabularx,caption,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[style=authoryear,maxcitenames=2,maxbibnames=5,giveninits=true,uniquename=init,url=false,backend=bibtex]{biblatex}
+\addbibresource{biblio.bib}
+\usepackage[hidelinks]{hyperref}
+\frenchsetup{SmallCapsFigTabCaptions=false}
+\captionsetup{font=small,labelfont=bf}
+\graphicspath{{figures/}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+% \todo{...} : reste à faire (rouge) ; chercher « \todo » avant de rendre
+\newcommand{\todo}[1]{\par\smallskip\noindent\textcolor{red!75!black}{\textbf{À faire} : #1}\par\smallskip}
+
+\title{Pictogrammes et toponymes de la carte de Cassini}
+\author{Mathieu Rivière\\\small M2 Humanités numériques, École nationale des chartes -- PSL\\\small Cours de SIG, 2026-2027}
+\date{Version de travail du \today}
+
+\begin{document}
+\maketitle
+\input{sections/01_contexte}
+\input{sections/02_etat_de_l_art}
+\input{sections/03_pipelines}
+\input{sections/04_donnees}
+\input{sections/05_lecture_carte}
+\input{sections/06_pipeline_a}
+\input{sections/07_pipeline_b}
+\input{sections/08_pipeline_c}
+\input{sections/09_cartes}
+\printbibliography
+\end{document}

@@ -1,0 +1,28 @@
+\section{Contexte et problématique}
+
+\subsection{Une carte à transformer en base de lieux}
+
+La carte de Cassini (1\string:86\,400, publiée à partir de 1756) représente des centaines de milliers de lieux habités et d'ouvrages par de petits pictogrammes. Chacun est, en général, accompagné d'un nom gravé à proximité. Pour l'historien, l'enjeu est de passer de l'image à une \textbf{base géohistorique} : une liste de lieux avec une position, un type et un nom.
+
+Nous appelons \textbf{lieu symbolisé} l'ensemble formé par un pictogramme (le \emph{signe}) et, s'il existe, son étiquette (le \emph{nom} ou toponyme).
+
+\subsection{Point de départ}
+
+Un stage mené en 2024 au Centre de recherches historiques (CRH-EHESS) a montré que l'on peut détecter et classer automatiquement les signes de Cassini \parencite{sutty2024}. Les noms restaient en dehors de ce travail. C'est à cet endroit que ce mini-mémoire commence.
+
+\subsection{Problématique}
+
+\textbf{Comment associer automatiquement chaque pictogramme de la carte de Cassini à son toponyme, et à quel point peut-on se fier au résultat à chaque étape ?}
+
+Trois questions en découlent :
+\begin{enumerate}
+  \item Faut-il un seul modèle qui fasse tout, ou une chaîne d'étapes spécialisées ?
+  \item Quelle étape fait perdre le plus de lieux : voir le signe, reconnaître sa classe, lire le nom ou les relier ?
+  \item Les erreurs sont-elles réparties au hasard, ou concentrées dans certains types de lieux et certaines zones de la carte ?
+\end{enumerate}
+
+Une hypothèse guide ce travail : signes et noms ne sont pas indépendants. Sans le nom, certains signes isolés passeraient inaperçus, même pour un lecteur humain.
+
+\subsection{Périmètre}
+
+Le mini-mémoire porte uniquement sur Cassini, dans l'exemplaire de la Library of Congress. Le passage à d'autres cartes n'est pas traité.

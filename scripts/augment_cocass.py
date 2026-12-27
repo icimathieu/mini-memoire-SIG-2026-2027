@@ -9,7 +9,7 @@ Recette du stage : 20 % des images d'entraînement (`ffull_detailed_train.json`,
 avec UNE retouche photométrique tirée au hasard (flou, gris, égalisation, pixels effacés, teinte/saturation,
 luminosité/contraste, gamma 10-130) ; les boîtes ne bougent pas. La validation (`fraw_detailed_val.json`) n'est pas augmentée.
 
-Usage : uv run python scripts/augment_cocass.py [--src data/cocass_release/Cocass] [--dst data/cocass_release/Cocass_aug] [--seed 42]
+Usage : uv run python scripts/augment_cocass.py [--src data/sources/cocass_release/Cocass] [--dst data/sources/cocass_release/Cocass_aug] [--seed 42]
 """
 
 import argparse
@@ -51,8 +51,8 @@ def merge_coco(files: list[Path], out: Path) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", type=Path, default=Path("data/cocass_release/Cocass"))
-    ap.add_argument("--dst", type=Path, default=Path("data/cocass_release/Cocass_aug"))
+    ap.add_argument("--src", type=Path, default=Path("data/sources/cocass_release/Cocass"))
+    ap.add_argument("--dst", type=Path, default=Path("data/sources/cocass_release/Cocass_aug"))
     ap.add_argument("--ratio", type=float, default=0.2)
     ap.add_argument("--seed", type=int, default=42)
     args = ap.parse_args()

@@ -1,0 +1,53 @@
+\section{Pipeline B : signes et noms en parallèle, puis liage}
+
+\subsection{Détecter et classer les signes}
+\label{sec:detection}
+
+Cette étape sert aussi au pipeline C. Nous avons réentraîné deux détecteurs sur les feuilles 6, 8 et 52 et sur les extraits synthétiques, puis nous les avons testés sur la feuille 165, tenue à l'écart (tableau~\ref{tab:detection}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Détecteur (30 époques) & Précision & Rappel & mAP50 & mAP50-95 \\
+\midrule
+YOLOv10x & 0,769 & 0,686 & 0,740 & 0,523 \\
+YOLO26x & 0,740 & 0,764 & 0,784 & 0,503 \\
+\bottomrule
+\end{tabular}
+\caption{Détection et classification sur la feuille 165 : moyennes simples sur les classes, au seuil du meilleur F1.}
+\label{tab:detection}
+\end{table}
+
+Pondérées par le nombre de signes, précision et rappel de YOLO26x montent à 0,86 et 0,89 : les classes fréquentes sont bien reconnues, et les rares font baisser la moyenne. YOLO26x progresse surtout sur ces classes rares, mais chaque modèle n'a été entraîné qu'une fois et elles comptent peu d'exemples.
+
+\todo{refaire la mesure après l'ajout des signes oubliés.}
+
+\subsection{Détecter et lire les noms}
+\todo{choisir un outil de lecture de texte sur cartes et le mesurer sur la feuille 52.}
+
+\subsection{Relier les noms aux signes}
+
+Avec les vraies positions, une règle simple et sans réglage relie correctement 91,5\,\% des 4\,060 noms de la feuille 52 (tableau~\ref{tab:liage}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lc@{}}
+\toprule
+Règle & Noms bien reliés \\
+\midrule
+Signe le plus proche du rectangle du nom & 77,0\,\% \\
+Signe le plus proche de la ligne médiane du nom & 83,8\,\% \\
+Même distance, avec un seul nom par signe & 91,5\,\% \\
+\bottomrule
+\end{tabular}
+\caption{Liage sur la feuille 52, à partir des vraies positions (cadre oracle).}
+\label{tab:liage}
+\end{table}
+
+Imposer un nom par signe efface presque l'effet de la densité : 91,7\,\% dans les zones clairsemées et 91,3\,\% dans les zones denses. Les chefs-lieux restent plus difficiles (82,1\,\%), car leurs noms sont grands et parfois éloignés du signe.
+
+\todo{mesurer la même règle sur les signes détectés et les noms lus.}
+
+\subsection{Résultat global}
+\todo{F1 des lieux complets (section~\ref{sec:eval-globale}).}

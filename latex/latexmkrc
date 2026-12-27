@@ -1,0 +1,4 @@
+$pdf_mode = 1;
+$out_dir = 'build';
+@default_files = ('main.tex');
+$success_cmd = 'cp build/main.pdf mini-memoire_SIG.pdf';

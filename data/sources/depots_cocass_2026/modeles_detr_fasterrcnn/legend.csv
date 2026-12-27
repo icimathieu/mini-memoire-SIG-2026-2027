@@ -1,0 +1,18 @@
+id,name,name_en,supercategory,description
+0,hameau,hamlet,settlement,group of a few houses
+1,moulin_a_eau,watermill,manmade_struct,mill on a watercourse
+2,clocher,parish church,settlement,village with a parish church (bell tower symbol)
+3,chateau,castle,settlement,castle or chateau
+4,abbaye,abbey,settlement,abbey
+5,maison,house,settlement,isolated house or farm
+6,chapelle,chapel,manmade_struct,chapel
+7,bourg,market town,built_area,market town drawn as an urban area
+8,calvaire_ou_oratoire,calvary or oratory,manmade_struct,wayside cross or oratory
+9,gentilhommiere,manor house,settlement,minor noble residence
+10,justice,gallows,manmade_struct,seigneurial gallows (justice patibulaire)
+11,ville,town,built_area,town drawn as an urban area
+12,cabane,hut,manmade_struct,hut or cabin
+13,prieure,priory,settlement,priory
+14,moulin_a_vent,windmill,manmade_struct,windmill
+15,fort,fort,manmade_struct,fort or redoubt
+16,autre,other,other,other symbol

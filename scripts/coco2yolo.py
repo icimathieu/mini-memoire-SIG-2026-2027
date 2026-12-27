@@ -1,7 +1,7 @@
 """Convertit un jeu COCO (images + JSON) en jeu YOLO pour `model.val()` / `model.train()` d'ultralytics.
 
-Les images sont liées symboliquement (pas copiées). Les catégories COCO doivent être numérotées 0..N-1
-(c'est le cas des JSON Cocass : 0 hameau … 16 autre, même ordre que le modèle du stage).
+Les images sont liées symboliquement (pas copiées). Les numéros des catégories COCO sont gardés
+(0 hameau … 16 autre, même ordre que le modèle du stage) ; un numéro sans classe est déclaré « vide ».
 
 Usage : uv run python scripts/coco2yolo.py ANNOTATIONS.json DOSSIER_IMAGES SORTIE [--split val]
 """
@@ -23,7 +23,7 @@ def main() -> None:
 
     coco = json.loads(a.ann.read_text(encoding="utf-8"))
     cats = sorted(coco["categories"], key=lambda c: c["id"])
-    assert [c["id"] for c in cats] == list(range(len(cats))), "catégories non contiguës à partir de 0"
+    noms = {c["id"]: c["name"] for c in cats}  # un numéro absent (12, ex-cabane) garde sa place : les numéros du stage ne bougent pas
     by_img = defaultdict(list)
     for an in coco["annotations"]:
         by_img[an["image_id"]].append(an)
@@ -49,7 +49,7 @@ def main() -> None:
         n_box += len(lines)
 
     yaml = [f"path: {a.out.resolve()}", f"train: images/{a.split}", f"val: images/{a.split}", "names:"]
-    yaml += [f"  {c['id']}: {c['name']}" for c in cats]
+    yaml += [f"  {i}: {noms.get(i, 'vide')}" for i in range(max(noms) + 1)]
     (a.out / "data.yaml").write_text("\n".join(yaml) + "\n")
     print(f"{len(coco['images'])} images, {n_box} boîtes → {a.out}/data.yaml")
 

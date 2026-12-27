@@ -1,0 +1,15 @@
+{
+ "couples_bruts": 30677,
+ "cellules_gardees": 10830,
+ "erreur_validation_px": {
+  "mediane": 1.3682249220211073,
+  "p90": 2.9340018910708188,
+  "max": 6.664959576507266,
+  "n": 878
+ },
+ "erreur_ajustement_px": {
+  "mediane": 0.00019119446744502418,
+  "p90": 0.0006311999892869858
+ },
+ "loc_m_par_px_approx": null
+}

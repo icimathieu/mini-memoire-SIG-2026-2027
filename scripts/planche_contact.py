@@ -1,6 +1,6 @@
 """Planche contact des images JP2 d'un dossier (une image par sous-dossier, lue à 1/32 via les niveaux JPEG 2000).
 
-Usage : uv run python scripts/planche_contact.py data/jaeger_rumsey outputs/jaeger_planche_contact.jpg [--cols 8] [--width 360]
+Usage : uv run python scripts/planche_contact.py data/sources/jaeger_rumsey outputs/jaeger_planche_contact.jpg [--cols 8] [--width 360]
 """
 
 import argparse

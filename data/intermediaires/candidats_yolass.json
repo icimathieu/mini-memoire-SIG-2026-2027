@@ -1,0 +1,1258 @@
+{
+ "info": {
+  "script": "scripts/candidats_yolass.py",
+  "source": "doi:10.5281/zenodo.25494568"
+ },
+ "candidats": [
+  {
+   "id": "006y000",
+   "feuille": "f006",
+   "centre": [
+    850.9,
+    6989.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.945
+  },
+  {
+   "id": "006y001",
+   "feuille": "f006",
+   "centre": [
+    10681.7,
+    689.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.919
+  },
+  {
+   "id": "006y002",
+   "feuille": "f006",
+   "centre": [
+    305.9,
+    7074.8
+   ],
+   "classe_modele": "calvaire_ou_oratoire",
+   "score": 0.898
+  },
+  {
+   "id": "006y003",
+   "feuille": "f006",
+   "centre": [
+    10422.0,
+    6356.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.897
+  },
+  {
+   "id": "006y004",
+   "feuille": "f006",
+   "centre": [
+    10643.3,
+    1441.2
+   ],
+   "classe_modele": "clocher",
+   "score": 0.867
+  },
+  {
+   "id": "006y005",
+   "feuille": "f006",
+   "centre": [
+    3212.2,
+    7112.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.862
+  },
+  {
+   "id": "006y006",
+   "feuille": "f006",
+   "centre": [
+    7813.3,
+    5614.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.772
+  },
+  {
+   "id": "006y007",
+   "feuille": "f006",
+   "centre": [
+    9513.1,
+    4414.8
+   ],
+   "classe_modele": "fort",
+   "score": 0.771
+  },
+  {
+   "id": "006y008",
+   "feuille": "f006",
+   "centre": [
+    2168.7,
+    4920.0
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.687
+  },
+  {
+   "id": "008y000",
+   "feuille": "f008",
+   "centre": [
+    9491.2,
+    6086.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.964
+  },
+  {
+   "id": "008y001",
+   "feuille": "f008",
+   "centre": [
+    10706.4,
+    5246.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.96
+  },
+  {
+   "id": "008y002",
+   "feuille": "f008",
+   "centre": [
+    10759.1,
+    4202.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.945
+  },
+  {
+   "id": "008y003",
+   "feuille": "f008",
+   "centre": [
+    10735.8,
+    5822.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.927
+  },
+  {
+   "id": "008y004",
+   "feuille": "f008",
+   "centre": [
+    9860.0,
+    6109.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.919
+  },
+  {
+   "id": "008y005",
+   "feuille": "f008",
+   "centre": [
+    5746.5,
+    4867.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.828
+  },
+  {
+   "id": "008y006",
+   "feuille": "f008",
+   "centre": [
+    3600.1,
+    4081.8
+   ],
+   "classe_modele": "moulin_a_vent",
+   "score": 0.822
+  },
+  {
+   "id": "008y007",
+   "feuille": "f008",
+   "centre": [
+    2359.6,
+    3448.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.81
+  },
+  {
+   "id": "008y008",
+   "feuille": "f008",
+   "centre": [
+    9109.0,
+    1102.6
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.8
+  },
+  {
+   "id": "008y009",
+   "feuille": "f008",
+   "centre": [
+    10555.2,
+    5240.1
+   ],
+   "classe_modele": "chapelle",
+   "score": 0.783
+  },
+  {
+   "id": "008y010",
+   "feuille": "f008",
+   "centre": [
+    9840.2,
+    5757.3
+   ],
+   "classe_modele": "hameau",
+   "score": 0.729
+  },
+  {
+   "id": "008y011",
+   "feuille": "f008",
+   "centre": [
+    10703.7,
+    3485.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.678
+  },
+  {
+   "id": "008y012",
+   "feuille": "f008",
+   "centre": [
+    2057.6,
+    5661.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.603
+  },
+  {
+   "id": "008y013",
+   "feuille": "f008",
+   "centre": [
+    7607.6,
+    2264.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.584
+  },
+  {
+   "id": "008y014",
+   "feuille": "f008",
+   "centre": [
+    378.6,
+    3823.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.564
+  },
+  {
+   "id": "008y015",
+   "feuille": "f008",
+   "centre": [
+    5773.6,
+    2270.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.563
+  },
+  {
+   "id": "008y016",
+   "feuille": "f008",
+   "centre": [
+    10047.1,
+    6986.8
+   ],
+   "classe_modele": "moulin_a_vent",
+   "score": 0.524
+  },
+  {
+   "id": "008y017",
+   "feuille": "f008",
+   "centre": [
+    9003.4,
+    3528.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.504
+  },
+  {
+   "id": "009y000",
+   "feuille": "f009",
+   "centre": [
+    5229.2,
+    3386.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.957
+  },
+  {
+   "id": "009y001",
+   "feuille": "f009",
+   "centre": [
+    9764.2,
+    2940.1
+   ],
+   "classe_modele": "hameau",
+   "score": 0.955
+  },
+  {
+   "id": "009y002",
+   "feuille": "f009",
+   "centre": [
+    697.5,
+    3720.9
+   ],
+   "classe_modele": "chateau",
+   "score": 0.954
+  },
+  {
+   "id": "009y003",
+   "feuille": "f009",
+   "centre": [
+    7726.5,
+    5396.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.951
+  },
+  {
+   "id": "009y004",
+   "feuille": "f009",
+   "centre": [
+    1774.6,
+    2157.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.949
+  },
+  {
+   "id": "009y005",
+   "feuille": "f009",
+   "centre": [
+    3542.3,
+    6558.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.943
+  },
+  {
+   "id": "009y006",
+   "feuille": "f009",
+   "centre": [
+    2349.1,
+    5743.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.942
+  },
+  {
+   "id": "009y007",
+   "feuille": "f009",
+   "centre": [
+    8693.1,
+    1290.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.942
+  },
+  {
+   "id": "009y008",
+   "feuille": "f009",
+   "centre": [
+    5254.2,
+    2948.6
+   ],
+   "classe_modele": "clocher",
+   "score": 0.941
+  },
+  {
+   "id": "009y009",
+   "feuille": "f009",
+   "centre": [
+    8883.4,
+    5931.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.941
+  },
+  {
+   "id": "009y010",
+   "feuille": "f009",
+   "centre": [
+    5750.8,
+    4471.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.94
+  },
+  {
+   "id": "009y011",
+   "feuille": "f009",
+   "centre": [
+    7495.8,
+    2844.0
+   ],
+   "classe_modele": "hameau",
+   "score": 0.939
+  },
+  {
+   "id": "009y012",
+   "feuille": "f009",
+   "centre": [
+    2546.2,
+    1022.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.939
+  },
+  {
+   "id": "009y013",
+   "feuille": "f009",
+   "centre": [
+    4877.6,
+    4524.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.938
+  },
+  {
+   "id": "009y014",
+   "feuille": "f009",
+   "centre": [
+    6356.6,
+    3009.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.938
+  },
+  {
+   "id": "009y015",
+   "feuille": "f009",
+   "centre": [
+    8335.4,
+    2560.4
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.936
+  },
+  {
+   "id": "009y016",
+   "feuille": "f009",
+   "centre": [
+    4344.5,
+    4648.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.935
+  },
+  {
+   "id": "009y017",
+   "feuille": "f009",
+   "centre": [
+    8976.1,
+    2232.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.933
+  },
+  {
+   "id": "009y018",
+   "feuille": "f009",
+   "centre": [
+    7072.1,
+    4928.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.927
+  },
+  {
+   "id": "009y019",
+   "feuille": "f009",
+   "centre": [
+    2698.7,
+    2671.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.926
+  },
+  {
+   "id": "009y020",
+   "feuille": "f009",
+   "centre": [
+    2651.4,
+    5091.3
+   ],
+   "classe_modele": "hameau",
+   "score": 0.926
+  },
+  {
+   "id": "009y021",
+   "feuille": "f009",
+   "centre": [
+    10391.8,
+    3801.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.924
+  },
+  {
+   "id": "009y022",
+   "feuille": "f009",
+   "centre": [
+    2017.3,
+    6997.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.921
+  },
+  {
+   "id": "009y023",
+   "feuille": "f009",
+   "centre": [
+    9480.5,
+    6347.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.92
+  },
+  {
+   "id": "009y024",
+   "feuille": "f009",
+   "centre": [
+    3918.1,
+    4692.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.92
+  },
+  {
+   "id": "009y025",
+   "feuille": "f009",
+   "centre": [
+    3810.6,
+    1027.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.918
+  },
+  {
+   "id": "009y026",
+   "feuille": "f009",
+   "centre": [
+    7515.5,
+    2086.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.914
+  },
+  {
+   "id": "009y027",
+   "feuille": "f009",
+   "centre": [
+    9403.5,
+    5648.7
+   ],
+   "classe_modele": "hameau",
+   "score": 0.911
+  },
+  {
+   "id": "009y028",
+   "feuille": "f009",
+   "centre": [
+    6737.7,
+    4266.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.909
+  },
+  {
+   "id": "009y029",
+   "feuille": "f009",
+   "centre": [
+    7034.7,
+    4847.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.904
+  },
+  {
+   "id": "009y030",
+   "feuille": "f009",
+   "centre": [
+    1496.0,
+    3780.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.9
+  },
+  {
+   "id": "009y031",
+   "feuille": "f009",
+   "centre": [
+    5919.3,
+    3258.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.9
+  },
+  {
+   "id": "009y032",
+   "feuille": "f009",
+   "centre": [
+    3846.2,
+    669.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.9
+  },
+  {
+   "id": "009y033",
+   "feuille": "f009",
+   "centre": [
+    5067.6,
+    5961.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.889
+  },
+  {
+   "id": "009y034",
+   "feuille": "f009",
+   "centre": [
+    9562.9,
+    2899.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.888
+  },
+  {
+   "id": "009y035",
+   "feuille": "f009",
+   "centre": [
+    1674.2,
+    6158.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.888
+  },
+  {
+   "id": "009y036",
+   "feuille": "f009",
+   "centre": [
+    4161.4,
+    4276.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.887
+  },
+  {
+   "id": "009y037",
+   "feuille": "f009",
+   "centre": [
+    6074.3,
+    2543.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.884
+  },
+  {
+   "id": "009y038",
+   "feuille": "f009",
+   "centre": [
+    5851.3,
+    3703.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.882
+  },
+  {
+   "id": "009y039",
+   "feuille": "f009",
+   "centre": [
+    7612.5,
+    1347.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.87
+  },
+  {
+   "id": "009y040",
+   "feuille": "f009",
+   "centre": [
+    3783.0,
+    1890.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.869
+  },
+  {
+   "id": "009y041",
+   "feuille": "f009",
+   "centre": [
+    3607.8,
+    5710.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.867
+  },
+  {
+   "id": "009y042",
+   "feuille": "f009",
+   "centre": [
+    4497.0,
+    5081.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.865
+  },
+  {
+   "id": "009y043",
+   "feuille": "f009",
+   "centre": [
+    6867.0,
+    4877.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.862
+  },
+  {
+   "id": "009y044",
+   "feuille": "f009",
+   "centre": [
+    9958.5,
+    2381.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.86
+  },
+  {
+   "id": "009y045",
+   "feuille": "f009",
+   "centre": [
+    3773.8,
+    6328.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.857
+  },
+  {
+   "id": "009y046",
+   "feuille": "f009",
+   "centre": [
+    7873.2,
+    2813.6
+   ],
+   "classe_modele": "hameau",
+   "score": 0.85
+  },
+  {
+   "id": "009y047",
+   "feuille": "f009",
+   "centre": [
+    4314.1,
+    1776.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.849
+  },
+  {
+   "id": "009y048",
+   "feuille": "f009",
+   "centre": [
+    2133.3,
+    7030.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.837
+  },
+  {
+   "id": "009y049",
+   "feuille": "f009",
+   "centre": [
+    9750.9,
+    3570.1
+   ],
+   "classe_modele": "hameau",
+   "score": 0.825
+  },
+  {
+   "id": "009y050",
+   "feuille": "f009",
+   "centre": [
+    2570.0,
+    5150.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.821
+  },
+  {
+   "id": "009y051",
+   "feuille": "f009",
+   "centre": [
+    8135.5,
+    2292.5
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.816
+  },
+  {
+   "id": "009y052",
+   "feuille": "f009",
+   "centre": [
+    1239.0,
+    3465.2
+   ],
+   "classe_modele": "maison",
+   "score": 0.805
+  },
+  {
+   "id": "009y053",
+   "feuille": "f009",
+   "centre": [
+    6983.6,
+    5362.3
+   ],
+   "classe_modele": "gentilhommiere",
+   "score": 0.803
+  },
+  {
+   "id": "009y054",
+   "feuille": "f009",
+   "centre": [
+    7855.9,
+    6188.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.801
+  },
+  {
+   "id": "009y055",
+   "feuille": "f009",
+   "centre": [
+    9240.8,
+    5608.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.798
+  },
+  {
+   "id": "009y056",
+   "feuille": "f009",
+   "centre": [
+    2291.5,
+    5700.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.79
+  },
+  {
+   "id": "009y057",
+   "feuille": "f009",
+   "centre": [
+    2276.0,
+    3187.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.787
+  },
+  {
+   "id": "009y058",
+   "feuille": "f009",
+   "centre": [
+    8714.6,
+    3560.3
+   ],
+   "classe_modele": "chateau",
+   "score": 0.784
+  },
+  {
+   "id": "009y059",
+   "feuille": "f009",
+   "centre": [
+    6233.4,
+    6190.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.776
+  },
+  {
+   "id": "009y060",
+   "feuille": "f009",
+   "centre": [
+    3948.5,
+    6331.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.769
+  },
+  {
+   "id": "009y061",
+   "feuille": "f009",
+   "centre": [
+    6971.6,
+    2467.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.765
+  },
+  {
+   "id": "009y062",
+   "feuille": "f009",
+   "centre": [
+    7923.1,
+    5126.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.759
+  },
+  {
+   "id": "009y063",
+   "feuille": "f009",
+   "centre": [
+    3411.4,
+    5634.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.757
+  },
+  {
+   "id": "009y064",
+   "feuille": "f009",
+   "centre": [
+    8190.0,
+    4467.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.752
+  },
+  {
+   "id": "009y065",
+   "feuille": "f009",
+   "centre": [
+    9919.4,
+    5880.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.747
+  },
+  {
+   "id": "009y066",
+   "feuille": "f009",
+   "centre": [
+    4079.9,
+    6334.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.735
+  },
+  {
+   "id": "009y067",
+   "feuille": "f009",
+   "centre": [
+    5164.4,
+    4066.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.734
+  },
+  {
+   "id": "009y068",
+   "feuille": "f009",
+   "centre": [
+    10804.7,
+    4626.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.731
+  },
+  {
+   "id": "009y069",
+   "feuille": "f009",
+   "centre": [
+    1704.2,
+    1198.4
+   ],
+   "classe_modele": "moulin_a_vent",
+   "score": 0.725
+  },
+  {
+   "id": "009y070",
+   "feuille": "f009",
+   "centre": [
+    8001.5,
+    6418.4
+   ],
+   "classe_modele": "maison",
+   "score": 0.706
+  },
+  {
+   "id": "009y071",
+   "feuille": "f009",
+   "centre": [
+    6853.0,
+    1243.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.686
+  },
+  {
+   "id": "009y072",
+   "feuille": "f009",
+   "centre": [
+    9162.0,
+    4049.5
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.681
+  },
+  {
+   "id": "009y073",
+   "feuille": "f009",
+   "centre": [
+    1514.9,
+    1717.0
+   ],
+   "classe_modele": "maison",
+   "score": 0.68
+  },
+  {
+   "id": "009y074",
+   "feuille": "f009",
+   "centre": [
+    1489.0,
+    3584.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.676
+  },
+  {
+   "id": "009y075",
+   "feuille": "f009",
+   "centre": [
+    3165.9,
+    2409.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.664
+  },
+  {
+   "id": "009y076",
+   "feuille": "f009",
+   "centre": [
+    6079.7,
+    4365.5
+   ],
+   "classe_modele": "maison",
+   "score": 0.644
+  },
+  {
+   "id": "009y077",
+   "feuille": "f009",
+   "centre": [
+    8521.5,
+    2204.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.604
+  },
+  {
+   "id": "009y078",
+   "feuille": "f009",
+   "centre": [
+    3982.5,
+    4649.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.597
+  },
+  {
+   "id": "009y079",
+   "feuille": "f009",
+   "centre": [
+    8252.9,
+    2279.5
+   ],
+   "classe_modele": "hameau",
+   "score": 0.594
+  },
+  {
+   "id": "009y080",
+   "feuille": "f009",
+   "centre": [
+    1700.5,
+    6903.3
+   ],
+   "classe_modele": "maison",
+   "score": 0.581
+  },
+  {
+   "id": "009y081",
+   "feuille": "f009",
+   "centre": [
+    10692.3,
+    2932.2
+   ],
+   "classe_modele": "hameau",
+   "score": 0.569
+  },
+  {
+   "id": "009y082",
+   "feuille": "f009",
+   "centre": [
+    1724.3,
+    953.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.569
+  },
+  {
+   "id": "009y083",
+   "feuille": "f009",
+   "centre": [
+    9744.3,
+    4384.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.542
+  },
+  {
+   "id": "009y084",
+   "feuille": "f009",
+   "centre": [
+    4786.9,
+    1303.8
+   ],
+   "classe_modele": "maison",
+   "score": 0.523
+  },
+  {
+   "id": "009y085",
+   "feuille": "f009",
+   "centre": [
+    8597.4,
+    1233.9
+   ],
+   "classe_modele": "hameau",
+   "score": 0.521
+  },
+  {
+   "id": "009y086",
+   "feuille": "f009",
+   "centre": [
+    7660.0,
+    926.9
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.509
+  },
+  {
+   "id": "009y087",
+   "feuille": "f009",
+   "centre": [
+    8638.0,
+    4223.6
+   ],
+   "classe_modele": "maison",
+   "score": 0.508
+  },
+  {
+   "id": "009y088",
+   "feuille": "f009",
+   "centre": [
+    5225.3,
+    4849.8
+   ],
+   "classe_modele": "hameau",
+   "score": 0.507
+  },
+  {
+   "id": "165y000",
+   "feuille": "f165",
+   "centre": [
+    3228.7,
+    1666.6
+   ],
+   "classe_modele": "hameau",
+   "score": 0.934
+  },
+  {
+   "id": "165y001",
+   "feuille": "f165",
+   "centre": [
+    2546.2,
+    3345.6
+   ],
+   "classe_modele": "hameau",
+   "score": 0.932
+  },
+  {
+   "id": "165y002",
+   "feuille": "f165",
+   "centre": [
+    4580.6,
+    351.9
+   ],
+   "classe_modele": "chapelle",
+   "score": 0.92
+  },
+  {
+   "id": "165y003",
+   "feuille": "f165",
+   "centre": [
+    1247.1,
+    3676.4
+   ],
+   "classe_modele": "moulin_a_eau",
+   "score": 0.914
+  },
+  {
+   "id": "165y004",
+   "feuille": "f165",
+   "centre": [
+    842.5,
+    2955.4
+   ],
+   "classe_modele": "clocher",
+   "score": 0.867
+  },
+  {
+   "id": "165y005",
+   "feuille": "f165",
+   "centre": [
+    326.8,
+    5721.7
+   ],
+   "classe_modele": "maison",
+   "score": 0.748
+  },
+  {
+   "id": "165y006",
+   "feuille": "f165",
+   "centre": [
+    1022.4,
+    2336.4
+   ],
+   "classe_modele": "chapelle",
+   "score": 0.704
+  },
+  {
+   "id": "165y007",
+   "feuille": "f165",
+   "centre": [
+    7327.5,
+    3122.1
+   ],
+   "classe_modele": "maison",
+   "score": 0.668
+  },
+  {
+   "id": "165y008",
+   "feuille": "f165",
+   "centre": [
+    3229.6,
+    3591.9
+   ],
+   "classe_modele": "maison",
+   "score": 0.541
+  }
+ ]
+}

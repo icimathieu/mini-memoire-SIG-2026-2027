@@ -1,0 +1,58 @@
+\section{Données et pré-traitement}
+
+\subsection{Données téléchargées}
+
+Tout part de trois sources ouvertes : les images de la carte, les annotations du stage et une feuille déjà vectorisée à la main (tableau~\ref{tab:sources}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}>{\hsize=.85\hsize}L>{\hsize=1.4\hsize}L>{\hsize=.75\hsize}L@{}}
+\toprule
+Source & Contenu & Ce que nous en utilisons \\
+\midrule
+Library of Congress & 174 feuilles numérisées, environ 7,3 m par pixel & Images de travail \\
+Feuille 52 vectorisée \parencite{abadie2019} & 4\,638 lieux et 4\,061 noms, liés entre eux & Signes, noms et liens \\
+Cocass \parencite{cocassbench} & 2\,971 extraits réels des feuilles 6, 8, 52 et 165, et 2\,925 extraits synthétiques, 17 classes & Signes \\
+\bottomrule
+\end{tabularx}
+\caption{Données téléchargées.}
+\label{tab:sources}
+\end{table}
+
+Les extraits synthétiques sont des cartes fabriquées dans QGIS, dans le style de Cassini, avec des lieux placés au hasard. Ils renforcent les classes rares.
+
+\todo{décrire les dépôts publiés par l'équipe du stage le 21 décembre 2026, dont le jeu de test de la feuille 9 \parencite{cocassdata}.}
+
+\subsection{Pré-traitement}
+
+\begin{enumerate}
+  \item \textbf{Recaler la feuille 52.} Elle a été vectorisée sur l'exemplaire de la BnF. Nous la reportons sur celui de la Library of Congress en appariant les traits gravés des deux images. Sur des blocs tenus à l'écart, l'erreur médiane est de 1,4 pixel, soit environ 10 m.
+  \item \textbf{Replacer les extraits du stage.} Les 2\,971 extraits réels sont repositionnés sur leur feuille d'origine et les signes vus plusieurs fois sont dédoublonnés.
+  \item \textbf{Uniformiser les boîtes des signes.} Chaque classe reçoit une taille fixe, la médiane des boîtes tracées à la main sur les feuilles 6, 8 et 165. Bourgs, villes et \enquote{autre} gardent une taille variable.
+  \item \textbf{Créer les rectangles des noms.} La feuille 52 donne seulement un point par nom. Nous redessinons chaque nom avec sa police et sa taille pour en déduire son rectangle.
+  \item \textbf{Compléter les oublis.} Un contrôle a trouvé des signes gravés mais non annotés, surtout de petites maisons isolées.
+\end{enumerate}
+
+\todo{donner le nombre de signes ajoutés, après relecture.}
+
+\subsection{Données de travail}
+
+Ces traitements donnent deux vérités terrain, toutes deux dans le repère de la Library of Congress (tableau~\ref{tab:vt}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}llLL@{}}
+\toprule
+Vérité terrain & Feuilles & Contenu & Sert à évaluer \\
+\midrule
+VT-12 & 6, 8, 52, 165 & 9\,829 signes avec leur classe, avant ajout des oublis & Détection, classification \\
+VT-1234 & 52 & 4\,638 signes, 4\,060 noms, leur texte et leurs liens ; 606 signes sans nom & Toutes les étapes et l'ensemble \\
+\bottomrule
+\end{tabularx}
+\caption{Vérités terrain du mini-mémoire.}
+\label{tab:vt}
+\end{table}
+
+Les feuilles 6, 8 et 165 ont été corrigées à la main. La feuille 52 est moins précise, car ses positions résultent d'un recalage.
+
+Le jeu de validation du stage ne suffit pas à juger un modèle : 99\,\% de ses signes apparaissent aussi dans des extraits d'entraînement voisins. Nous mettons donc une feuille entière de côté, la 165, pour tester la détection.

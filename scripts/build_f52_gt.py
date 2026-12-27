@@ -1,7 +1,7 @@
 """Vérité terrain T1-T4 de la feuille 52 de Cassini, en pixels du raster Didomena, + découpage en tuiles 1280 × 1280.
 
 Source : *A GIS reconstruction of the Cassini « Carte de France » sheet No. 52* (GeoHistoricalData EHESS/IGN/UCA, 2019,
-doi:10.25721/65a8-5q97, CC BY 3.0 FR) — `data/cassini_f52_didomena/cassini52_total/qgis_project/data/`.
+doi:10.25721/65a8-5q97, CC BY 3.0 FR) — `data/sources/cassini_f52_didomena/cassini52_total/qgis_project/data/`.
 
 - Lieux (T1-T2) : `relative_entities` (lieux ponctuels) + `triangulated_entities` (chefs-lieux : clochers, bourgs, villes…),
   classe ramenée aux 17 classes du modèle du stage.
@@ -9,7 +9,7 @@ doi:10.25721/65a8-5q97, CC BY 3.0 FR) — `data/cassini_f52_didomena/cassini52_t
   chefs-lieux (`Etiquette_1`/`Etiquette_2`, `X_etiquette`/`Y_etiquette`, `Taille_Police`).
 - Liens (T4) : `id_lieu` → `relative_entities.id` ; pour un chef-lieu, l'étiquette est portée par le lieu lui-même.
 
-Sorties (`data/f52_gt/`) : `f52_gt.json` (lieux, toponymes, liens en pixels de la feuille), `tiles.json` (index des tuiles),
+Sorties (`data/intermediaires/f52_didomena_bnf/`) : `f52_gt.json` (lieux, toponymes, liens en pixels de la feuille), `tiles.json` (index des tuiles),
 `tiles/*.jpg` (images, non versionnées), `apercu_tuile.jpg` (contrôle visuel d'une tuile).
 
 Usage : uv run python scripts/build_f52_gt.py [--tile 1280] [--stride 1280]
@@ -23,8 +23,8 @@ import numpy as np
 import rasterio
 from PIL import Image, ImageDraw
 
-SRC = Path("data/cassini_f52_didomena/cassini52_total/qgis_project/data")
-OUT = Path("data/f52_gt")
+SRC = Path("data/sources/cassini_f52_didomena/cassini52_total/qgis_project/data")
+OUT = Path("data/intermediaires/f52_didomena_bnf")
 CLASSES = ["hameau", "moulin_a_eau", "clocher", "chateau", "abbaye", "maison", "chapelle", "bourg", "calvaire_ou_oratoire",
            "gentilhommiere", "justice", "ville", "cabane", "prieure", "moulin_a_vent", "fort", "autre"]
 TYPE2CLS = {"Hameau": "hameau", "Maison": "maison", "Moulin à eau": "moulin_a_eau", "Château": "chateau", "Chapelle": "chapelle",

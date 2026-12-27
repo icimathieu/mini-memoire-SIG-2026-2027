@@ -6,7 +6,7 @@ __pycache__/
 .DS_Store
 
 # Travail des stagiaires 2024 (dépôt privé CRH-EHESS, poids, gpkg) : jamais versionné
-Lieux_symbolisés_de_Cassini/
+Lieux_symbolis*_de_Cassini*/
 
 # Données lourdes : on versionne les métadonnées (json, xml, README), pas les images
 *.jp2
@@ -36,18 +36,44 @@ outputs/
 # PDF et polices des jeux de données tiers (posters, publications)
 data/**/*.pdf
 data/**/*.ttf
-data/cassini_f52_didomena/cassini52_total/publication/
+data/sources/cassini_f52_didomena/cassini52_total/publication/
 
 # Release publique Cocass (1,75 Go, retéléchargeable) : jamais versionnée
-data/cocass_release/
+data/sources/cocass_release/
 
 # Données de travail des serveurs de calcul (chauffage) : poids, jeux convertis
 weights/
 data/cocass_val/
 data/yolass_val/
 /run_*.sh
-data/f52_gt/tiles/
-data/f52_gt/*.jpg
+data/intermediaires/f52_didomena_bnf/tiles/
+data/intermediaires/f52_didomena_bnf/*.jpg
 
 # Mémoire de travail de l agent (notes internes) : jamais versionnée
 /CLAUDE.md
+data/intermediaires/f52_didomena_loc/*.jpg
+data/intermediaires/f52_didomena_loc/points_appui.npz
+data/verites_terrain/vt12/synthetiques.json
+
+# Mails (adresses personnelles : ne jamais versionner, dépôt public)
+/context/mails/
+# LaTeX : fichiers auxiliaires
+/latex/build/
+# Article en ligne (82 Mo, HAL hal-04968505)
+/context/docs/103_JLArnaud_Cassini_Legende.pdf
+
+# Dépôts Cocass publiés le 2026-12-21 (retéléchargeables, CC BY-NC) : on garde les README et la légende
+data/sources/depots_cocass_2026/**
+!data/sources/depots_cocass_2026/**/
+!data/sources/depots_cocass_2026/**/README.md
+!data/sources/depots_cocass_2026/**/legend.csv
+!data/sources/depots_cocass_2026/**/sheets.csv
+
+# images et étiquettes YOLO (régénérées par build_decoupage.py --yolo)
+data/yolo/
+# (guides internes du stage, avec adresses)
+data/sources/depots_cocass_2026/donnees/sheet*/README.md
+
+# Gros fichiers refaits par un script (copie sur le dataset HF)
+data/verites_terrain/vt12/decoupage/train.json
+data/verites_terrain/vt12/jeu_sans_f165/train.json

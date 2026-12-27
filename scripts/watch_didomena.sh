@@ -37,7 +37,7 @@ done
 
 if [ ${#ids} -gt 0 ] && [ $n -eq ${#ids} ]; then
   touch "$DEST/.done"
-  notify "Planche 52 téléchargée : $n fichier(s) dans ~/.local/share/watch-didomena/fichiers (à ranger dans data/cassini_f52_didomena)"
+  notify "Planche 52 téléchargée : $n fichier(s) dans ~/.local/share/watch-didomena/fichiers (à ranger dans data/sources/cassini_f52_didomena)"
 else
   notify "Site en ligne mais $n/${#ids} fichier(s) récupéré(s) : voir watch.log, téléchargement manuel possible"
 fi

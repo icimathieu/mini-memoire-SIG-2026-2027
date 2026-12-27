@@ -1,0 +1,136 @@
+{
+ "ensemble": {
+  "clochers_apparies": 614,
+  "part_nous_plus_proche": 0.64,
+  "nous": {
+   "residuel_median_m": 97,
+   "residuel_p90_m": 294
+  },
+  "stage": {
+   "residuel_median_m": 126,
+   "residuel_p90_m": 341
+  }
+ },
+ "feuilles": [
+  {
+   "feuille": 6,
+   "clochers": 191,
+   "apparies": 94,
+   "nous": {
+    "decalage_m": [
+     37.0,
+     163.0
+    ],
+    "brut_median_m": 185,
+    "residuel_median_m": 76,
+    "residuel_p90_m": 300
+   },
+   "stage": {
+    "decalage_m": [
+     -278.0,
+     124.0
+    ],
+    "brut_median_m": 315,
+    "residuel_median_m": 102,
+    "residuel_p90_m": 362
+   },
+   "part_nous_plus_proche": 0.88
+  },
+  {
+   "feuille": 8,
+   "clochers": 201,
+   "apparies": 181,
+   "nous": {
+    "decalage_m": [
+     9.0,
+     101.0
+    ],
+    "brut_median_m": 130,
+    "residuel_median_m": 77,
+    "residuel_p90_m": 164
+   },
+   "stage": {
+    "decalage_m": [
+     -39.0,
+     -95.0
+    ],
+    "brut_median_m": 152,
+    "residuel_median_m": 108,
+    "residuel_p90_m": 279
+   },
+   "part_nous_plus_proche": 0.67
+  },
+  {
+   "feuille": 9,
+   "clochers": 68,
+   "apparies": 65,
+   "nous": {
+    "decalage_m": [
+     17.0,
+     114.0
+    ],
+    "brut_median_m": 146,
+    "residuel_median_m": 81,
+    "residuel_p90_m": 177
+   },
+   "stage": {
+    "decalage_m": [
+     61.0,
+     52.0
+    ],
+    "brut_median_m": 127,
+    "residuel_median_m": 127,
+    "residuel_p90_m": 281
+   },
+   "part_nous_plus_proche": 0.71
+  },
+  {
+   "feuille": 52,
+   "clochers": 232,
+   "apparies": 194,
+   "nous": {
+    "decalage_m": [
+     123.0,
+     104.0
+    ],
+    "brut_median_m": 217,
+    "residuel_median_m": 160,
+    "residuel_p90_m": 389
+   },
+   "stage": {
+    "decalage_m": [
+     113.0,
+     -220.0
+    ],
+    "brut_median_m": 302,
+    "residuel_median_m": 194,
+    "residuel_p90_m": 404
+   },
+   "part_nous_plus_proche": 0.62
+  },
+  {
+   "feuille": 165,
+   "clochers": 144,
+   "apparies": 80,
+   "nous": {
+    "decalage_m": [
+     54.0,
+     364.0
+    ],
+    "brut_median_m": 381,
+    "residuel_median_m": 87,
+    "residuel_p90_m": 482
+   },
+   "stage": {
+    "decalage_m": [
+     -463.0,
+     280.0
+    ],
+    "brut_median_m": 547,
+    "residuel_median_m": 66,
+    "residuel_p90_m": 418
+   },
+   "part_nous_plus_proche": 0.31
+  }
+ ]
+}

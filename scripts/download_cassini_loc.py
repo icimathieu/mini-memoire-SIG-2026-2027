@@ -7,7 +7,7 @@ page pointent vers le stockage public tile.loc.gov, qui répond normalement :
 (JPEG 2000 pleine résolution, ~10 800 × 7 250 px, ~17 Mo ; le TIFF « master » fait ~235 Mo, non téléchargé.)
 Numéros relevés le 2026-11-29 : cs000001 à cs000175, sauf cs000160 (404).
 
-Sortie : data/cassini_loc/csNNNNNN.jp2 ; reprend là où il s'est arrêté (fichiers complets ignorés).
+Sortie : data/sources/cassini_loc/csNNNNNN.jp2 ; reprend là où il s'est arrêté (fichiers complets ignorés).
 Usage : uv run python scripts/download_cassini_loc.py [--first 1] [--last 175] [--pause 2]
 """
 

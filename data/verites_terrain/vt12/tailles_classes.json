@@ -1,0 +1,132 @@
+{
+ "regle": "boîte de taille fixe par classe, centrée sur le signe ; tailles = largeur et hauteur médianes des boîtes tracées à la main sur F6, F8, F165 (stage 2024), en px du JP2 LoC (~7,3 m/px)",
+ "classes_variables": [
+  "autre",
+  "bourg",
+  "ville"
+ ],
+ "n_min": 5,
+ "autre_sans_boite_carre_px": 47.0,
+ "tailles": [
+  {
+   "classe": "hameau",
+   "n_gold": 1322,
+   "regle": "fixe",
+   "w": 54.1,
+   "h": 54.3
+  },
+  {
+   "classe": "moulin_a_eau",
+   "n_gold": 248,
+   "regle": "fixe",
+   "w": 31.8,
+   "h": 31.8
+  },
+  {
+   "classe": "clocher",
+   "n_gold": 502,
+   "regle": "fixe",
+   "w": 61.0,
+   "h": 80.4
+  },
+  {
+   "classe": "chateau",
+   "n_gold": 216,
+   "regle": "fixe",
+   "w": 54.2,
+   "h": 54.3
+  },
+  {
+   "classe": "abbaye",
+   "n_gold": 19,
+   "regle": "fixe",
+   "w": 55.9,
+   "h": 64.0
+  },
+  {
+   "classe": "maison",
+   "n_gold": 2103,
+   "regle": "fixe",
+   "w": 44.3,
+   "h": 42.6
+  },
+  {
+   "classe": "chapelle",
+   "n_gold": 119,
+   "regle": "fixe",
+   "w": 45.3,
+   "h": 43.0
+  },
+  {
+   "classe": "bourg",
+   "n_gold": 25,
+   "regle": "variable",
+   "w_med": 73.7,
+   "h_med": 64.0
+  },
+  {
+   "classe": "calvaire_ou_oratoire",
+   "n_gold": 19,
+   "regle": "fixe",
+   "w": 26.6,
+   "h": 30.9
+  },
+  {
+   "classe": "gentilhommiere",
+   "n_gold": 11,
+   "regle": "fixe",
+   "w": 46.5,
+   "h": 37.8
+  },
+  {
+   "classe": "justice",
+   "n_gold": 7,
+   "regle": "fixe",
+   "w": 30.4,
+   "h": 25.0
+  },
+  {
+   "classe": "ville",
+   "n_gold": 21,
+   "regle": "variable",
+   "w_med": 119.5,
+   "h_med": 129.2
+  },
+  {
+   "classe": "cabane",
+   "n_gold": 14,
+   "fondue_dans": "autre",
+   "regle": "fixe",
+   "w": 18.6,
+   "h": 23.6
+  },
+  {
+   "classe": "prieure",
+   "n_gold": 11,
+   "regle": "fixe",
+   "w": 59.4,
+   "h": 69.4
+  },
+  {
+   "classe": "moulin_a_vent",
+   "n_gold": 435,
+   "regle": "fixe",
+   "w": 44.9,
+   "h": 54.8
+  },
+  {
+   "classe": "fort",
+   "n_gold": 18,
+   "regle": "fixe",
+   "w": 42.7,
+   "h": 37.4
+  },
+  {
+   "classe": "autre",
+   "n_gold": 2,
+   "regle": "variable",
+   "w_med": 53.4,
+   "h_med": 46.4
+  }
+ ]
+}

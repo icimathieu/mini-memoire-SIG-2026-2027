@@ -4,8 +4,8 @@
 #   2. inférence SAHI en zéro-shot sur la feuille VIII de Jaeger (image entière, non rognée).
 # Prérequis (copiés à côté du code, non versionnés) :
 #   weights/best.pt                    poids YOLOv10x du stage CRH-EHESS 2024 (à demander aux auteurs)
-#   data/cocass_val/                   fraw_detailed_val.json + images, tirés de data/cocass_release/Cocass/
-#   data/jaeger/jaeger_VIII.jp2        = data/jaeger_rumsey/011_feuille_08_VIII/image.jp2
+#   data/cocass_val/                   fraw_detailed_val.json + images, tirés de data/sources/cocass_release/Cocass/
+#   data/jaeger/jaeger_VIII.jp2        = data/sources/jaeger_rumsey/011_feuille_08_VIII/image.jp2
 # Lancement (machine partagée : 6 threads, priorité basse, mémoire plafonnée, dans une session screen) :
 #   screen -S mmsig nice -n 10 systemd-run --user --scope -p MemoryMax=24G -p MemorySwapMax=0 bash run_etapes_1_2.sh
 set -e
